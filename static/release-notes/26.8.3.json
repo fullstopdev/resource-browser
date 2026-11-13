@@ -1,0 +1,54 @@
+{
+  "toVer": "26.8.3",
+  "fromVer": "26.8.2",
+  "notes": {
+    "newResources": [],
+    "removedResources": [],
+    "modifiedResources": [
+      {
+        "kind": "ManagementRouter",
+        "apiVersion": "bootstrap.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.interface",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.interface available on ManagementRouter; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipMTU",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipMTU available on ManagementRouter; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "TransactionResult",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.skipPipeline",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.skipPipeline available on TransactionResult; existing manifests remain valid."
+          }
+        ]
+      }
+    ],
+    "deprecated": []
+  },
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "modified": 2,
+    "deprecated": 0,
+    "unchanged": 293,
+    "specChanges": 3
+  },
+  "timestamp": 1794589758179,
+  "source": "comparison"
+}

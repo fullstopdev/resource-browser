@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-10-23T22:59:22.776Z",
-  "latest": "26.8.2",
+  "generatedAt": "2026-11-13T17:12:48.851Z",
+  "latest": "26.8.3",
   "entries": [
+    {
+      "toVer": "26.8.3",
+      "fromVer": "26.8.2",
+      "source": "comparison",
+      "timestamp": 1794589758179,
+      "summary": {
+        "added": 0,
+        "removed": 0,
+        "modified": 2,
+        "deprecated": 0,
+        "unchanged": 293,
+        "specChanges": 3
+      }
+    },
     {
       "toVer": "26.8.2",
       "fromVer": "26.8.1",
