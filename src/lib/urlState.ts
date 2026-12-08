@@ -80,10 +80,18 @@ export function resolveCrdFromParam(
 	return byShort ?? null;
 }
 
-/** Prefer kind for shareable catalog links; fall back to manifest FQDN. */
-export function crdParamForResource(resource: CrdResource): string {
+/**
+ * Prefer kind for shareable catalog links; fall back to manifest FQDN when the kind is
+ * missing or shared by several CRDs (e.g. `Destination` in logging, snmp and remotewrite).
+ */
+export function crdParamForResource(resource: CrdResource, resources: CrdResource[] = []): string {
 	const kind = displayKind(resource);
-	return kind || resource.name;
+	if (!kind) return resource.name;
+	const lower = kind.toLowerCase();
+	const ambiguous = resources.some(
+		(r) => r.name !== resource.name && displayKind(r).toLowerCase() === lower
+	);
+	return ambiguous ? resource.name : kind;
 }
 
 export function parseCatalogParams(params: URLSearchParams): CatalogUrlState {

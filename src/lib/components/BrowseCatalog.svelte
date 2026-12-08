@@ -4,7 +4,7 @@
 	import type { ResourceViewMode } from '$lib/resourceView';
 	import { displayGroup, displayKind } from '$lib/resourceSearch';
 	import type { CrdResource, EdaRelease } from '$lib/structure';
-	import { crdParamForResource } from '$lib/urlState';
+	import { crdParamForResource, resolveCrdFromParam } from '$lib/urlState';
 	import { getLatestVersion } from '$lib/versions';
 	import { onMount } from 'svelte';
 	import {
@@ -147,7 +147,9 @@
 		modalInitialViewMode = viewMode;
 		modalHighlightPaths = [];
 		modalOpen = true;
-		onResourceModalOpen?.(crdParamForResource(res));
+		const crd = crdParamForResource(res, allResources);
+		openedInitialResource = crd;
+		onResourceModalOpen?.(crd);
 	}
 
 	function closeResourceModal() {
@@ -159,10 +161,7 @@
 	}
 
 	$: if (initialCrd && initialCrd !== openedInitialResource && allResources.length > 0) {
-		const res =
-			allResources.find((r) => r.name === initialCrd) ||
-			allResources.find((r) => displayKind(r).toLowerCase() === initialCrd.toLowerCase()) ||
-			allResources.find((r) => r.name.split('.')[0].toLowerCase() === initialCrd.toLowerCase());
+		const res = resolveCrdFromParam(allResources, initialCrd);
 		openedInitialResource = initialCrd;
 		if (res) {
 			modalResource = res;

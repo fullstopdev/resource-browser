@@ -317,7 +317,7 @@ import {
 		showBrowseMode = true;
 		previousBrowseRelease = $selectedRelease.name;
 		if (resourceInRelease) {
-			catalogUrlCrd = crdParamForResource(resourceInRelease);
+			catalogUrlCrd = crdParamForResource(resourceInRelease, $crdMetaStore);
 			catalogUrlVersion = undefined;
 			syncCatalogUrl({
 				release: $selectedRelease.name,

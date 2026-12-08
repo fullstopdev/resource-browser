@@ -105,6 +105,17 @@ describe('catalog URL helpers', () => {
 
 	it('prefers kind in crd param', () => {
 		expect(crdParamForResource(resources[0])).toBe('NetworkInstance');
+		expect(crdParamForResource(resources[0], resources)).toBe('NetworkInstance');
+	});
+
+	it('uses the FQDN when several CRDs share a kind', () => {
+		const destinations: CrdResource[] = [
+			{ name: 'destinations.logging.eda.nokia.com', kind: 'Destination', group: 'logging.eda.nokia.com', versions: [] },
+			{ name: 'destinations.snmp.eda.nokia.com', kind: 'Destination', group: 'snmp.eda.nokia.com', versions: [] }
+		];
+		const param = crdParamForResource(destinations[1], destinations);
+		expect(param).toBe('destinations.snmp.eda.nokia.com');
+		expect(resolveCrdFromParam(destinations, param)?.name).toBe('destinations.snmp.eda.nokia.com');
 	});
 });
 
