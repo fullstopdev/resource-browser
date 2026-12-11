@@ -319,7 +319,8 @@ export function groupNewResourcesByKind(items: NewResource[]): GroupedNewResourc
 
 	for (const item of items) {
 		const group = item.group ?? deriveGroupFromApiVersion(item.apiVersion);
-		const existing = map.get(item.kind);
+		const key = `${group}/${item.kind}`;
+		const existing = map.get(key);
 
 		if (existing) {
 			if (!existing.apiVersions.some((v) => v.apiVersion === item.apiVersion)) {
@@ -333,7 +334,7 @@ export function groupNewResourcesByKind(items: NewResource[]): GroupedNewResourc
 				existing.group = item.group;
 			}
 		} else {
-			map.set(item.kind, {
+			map.set(key, {
 				kind: item.kind,
 				group,
 				crdName: item.crdName,

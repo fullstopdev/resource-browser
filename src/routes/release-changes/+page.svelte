@@ -408,7 +408,7 @@
 																</tr>
 															</thead>
 															<tbody>
-																{#each group.resources as resource (resource.kind)}
+																{#each group.resources as resource (`${resource.group}/${resource.kind}`)}
 																	<tr>
 																		<td class="release-notes-table__col-kind">
 																			<button
@@ -582,13 +582,13 @@
 																</tr>
 															</thead>
 															<tbody>
-																{#each group.resources as resource (resource.kind)}
+																{#each group.resources as resource (`${resource.kind}-${resource.apiVersion}`)}
 																	{@const changes = sortFieldChanges(
 																		partitionFieldChanges(resource.changes).operational,
 																		'severity'
 																	)}
 																	{#if changes.length > 0}
-																		{#each changes as change, i (`${resource.kind}-${change.field}-${i}`)}
+																		{#each changes as change, i (`${resource.apiVersion}-${resource.kind}-${change.field}-${i}`)}
 																			<tr>
 																				{#if i === 0}
 																					<td
