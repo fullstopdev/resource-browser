@@ -2,2293 +2,2443 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://eda-resource-browser.pages.dev/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/sitemap</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/spec-search</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/spec-search-auto</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/comparison</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/validate-yaml</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/dependency-map</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/release-changes</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/ai</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/api-comparison</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/api-explorer</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/architecture</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/build-deploy</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/catalog</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/comparison</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/data-pipeline</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/dependency-map</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/release-changes</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/security</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/spec-search</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/testing</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/urls</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://eda-resource-browser.pages.dev/docs/validate-yaml</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AccountingPolicy&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AccountingPolicy&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AccountingPolicyState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AccountingPolicyState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AggregateRoute&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AggregateRoute&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AlarmDefinition&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AlarmDefinition&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AlarmOverlay&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AlarmOverlay&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AlarmPolicy&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AlarmPolicy&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Alarm&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Alarm&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Allocation&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Allocation&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=analyzealarms.interfaces.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=analyzealarms.interfaces.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=analyzealarms.protocols.eda.nokia.com&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=analyzealarms.protocols.eda.nokia.com&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AppInstaller&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AppInstaller&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ApplyAllocation&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ApplyAllocation&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ApplyTopology&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ApplyTopology&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Artifact&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Artifact&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ASPathSetDeployment&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ASPathSetDeployment&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ASPathSet&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ASPathSet&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AssociationPolicy&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AssociationPolicy&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AssociationPolicyState&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AssociationPolicyState&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AttachmentLookup&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AttachmentLookup&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AuthenticationPolicy&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AuthenticationPolicy&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=AuthenticationPolicyState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=AuthenticationPolicyState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Backend&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Backend&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BackendState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BackendState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Banner&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Banner&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BannerState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BannerState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BGPGroupDeployment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BGPGroupDeployment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BGPGroup&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BGPGroup&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BGPGroupState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BGPGroupState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BGPPeer&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BGPPeer&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BGPPeerState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BGPPeerState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Bot&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=bots.discord.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Branch&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=bots.slack.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Breakout&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Branch&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BridgeDomainDeployment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Breakout&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BridgeDomainInterconnect&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BridgeDomainDeployment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BridgeDomainInterconnectState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BridgeDomainInterconnect&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BridgeDomain&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BridgeDomainInterconnectState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BridgeDomainState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BridgeDomain&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BridgeInterface&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BridgeDomainState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=BridgeInterfaceState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BridgeInterface&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Catalog&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=BridgeInterfaceState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=CertificateCheck&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Catalog&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Chassis&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=CertificateCheck&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=CheckDefaultBgpPeers&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Chassis&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=CheckInterfaces&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=CheckDefaultBgpPeers&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClientProvider&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=CheckInterfaces&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClientTable&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClientProvider&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=CliPlugin&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClientTable&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterConsumer&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=CliPlugin&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=clusterdestinations.remotewrite.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterConsumer&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=clusterdestinations.snmp.eda.nokia.com&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=clusterdestinations.remotewrite.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterDiscovery&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=clusterdestinations.snmp.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=clusterexports.influxdb.eda.nokia.com&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterDiscovery&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=clusterexports.nats.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=clusterexports.influxdb.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=clusterexports.remotewrite.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=clusterexports.nats.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterGitHubAction&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=clusterexports.remotewrite.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterGitHubInstance&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterGitHubAction&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterGitHubIssue&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterGitHubInstance&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterGitlabInstance&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterGitHubIssue&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterGitlabIssue&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterGitlabInstance&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterGitlabPipeline&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterGitlabIssue&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterIncident&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterGitlabPipeline&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterInstance&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterIncident&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterMetricExport&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterInstance&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterNotifier&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterJiraInstance&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterPager&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterJiraIssue&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterProducer&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterMetricExport&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=clusterproviders.core.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterNotifier&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=clusterproviders.notifiers.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterPager&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterPublisher&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterProducer&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterReceiver&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=clusterproviders.core.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterRole&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=clusterproviders.notifiers.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterServer&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterPublisher&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterSimLink&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterReceiver&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterStandardOut&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterRole&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterSubscriber&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterServer&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterTopoLink&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterSimLink&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterTopoLinkState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterStandardOut&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ClusterTrapGroup&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterSubscriber&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=CommunitySetDeployment&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterTopoLink&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=CommunitySet&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterTopoLinkState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Component&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ClusterTrapGroup&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Configlet&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=CommunitySetDeployment&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ConfigletState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=CommunitySet&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ConnectAudit&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Component&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ConnectInterface&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Configlet&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ConnectPluginActionable&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ConfigletState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ConnectPluginHeartbeat&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ConnectAudit&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ConnectPlugin&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ConnectInterface&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Consumer&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ConnectPluginActionable&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ControlModule&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ConnectPluginHeartbeat&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ControlPlaneFilter&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ConnectPlugin&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=CPUOverlay&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Consumer&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=CreateGithubIssue&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ControlModule&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=CreateGitlabIssue&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ControlPlaneFilter&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=CreateIncident&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=CPUOverlay&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultAggregateRoute&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=CreateGithubIssue&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultBGPGroupDeployment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=CreateGitlabIssue&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultBGPGroup&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=CreateIncident&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultBGPPeer&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultAggregateRoute&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultInterface&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultBGPGroupDeployment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultInterfaceState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultBGPGroup&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultISISInstanceDeployment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultBGPPeer&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultISISInstance&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultInterface&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultISISInterface&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultInterfaceState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultLDPInterface&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultISISInstanceDeployment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultLDPRouterDeployment&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultISISInstance&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultLDPRouter&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultISISInterface&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultLoopbackInterface&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultLDPInterface&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultLoopbackInterfaceState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultLDPRouterDeployment&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultMTU&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultLDPRouter&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultOSPFAreaDeployment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultLoopbackInterface&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultOSPFArea&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultLoopbackInterfaceState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultOSPFInstanceDeployment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultMTU&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultOSPFInstance&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultOSPFAreaDeployment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultOSPFInterface&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultOSPFArea&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultRouteReflectorClient&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultOSPFInstanceDeployment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultRouteReflector&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultOSPFInstance&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultRouter&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultOSPFInterface&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultRouterState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultRouteReflectorClient&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DefaultStaticRoute&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultRouteReflector&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DeployImagePipeline&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultRouter&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DeployImage&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultRouterState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Designer&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DefaultStaticRoute&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=destinations.logging.eda.nokia.com&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DeployImagePipeline&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=destinations.remotewrite.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DeployImage&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=destinations.snmp.eda.nokia.com&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Designer&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DeviationAction&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=destinations.logging.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DeviationOverlay&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=destinations.remotewrite.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Deviation&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=destinations.snmp.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DHCPRelay&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DeviationAction&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Discovery&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DeviationOverlay&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DiscoveryAggregateState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Deviation&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DiscoveryState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DHCPRelay&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DNSCheck&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Discovery&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DNSClient&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DiscoveryAggregateState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DNSClientState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DiscoveryState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Drain&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DNSCheck&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=DrainState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DNSClient&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=EdgeInterface&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DNSClientState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=EdgePing&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Drain&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=EgressPolicy&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=DrainState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=EngineConfig&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=EdgeInterface&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=exports.influxdb.eda.nokia.com&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=EdgePing&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=exports.nats.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=EgressPolicy&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=exports.prom.eda.nokia.com&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=EngineConfig&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=exports.remotewrite.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=exports.influxdb.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=FabricModule&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=exports.nats.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Fabric&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=exports.prom.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=FabricState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=exports.remotewrite.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=FabricTopology&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=FabricModule&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Fan&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Fabric&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=FilterDeployment&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=FabricState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Filter&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=FabricTopology&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ForwardingClass&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Fan&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=FTPServer&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=FilterDeployment&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=FTPServerState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Filter&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GitHubAction&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ForwardingClass&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GitHubInstance&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=FTPServer&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GitHubIssue&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=FTPServerState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GitlabInstance&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GitHubAction&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GitlabIssue&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GitHubInstance&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GitlabPipeline&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GitHubIssue&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GlobalConfig&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GitlabInstance&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GroupTagPoolSetup&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GitlabIssue&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GroupTag&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GitlabPipeline&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GroupTagState&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GlobalConfig&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GRPCServer&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GroupTagPoolSetup&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=GRPCServerState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GroupTag&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=HttpProxy&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GroupTagState&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=HTTPServer&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GRPCServer&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=HTTPServerState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=GRPCServerState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Incident&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=HealthOverlay&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=IndexAllocationPool&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=HttpProxy&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=IngressPolicy&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=HTTPServer&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Init&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=HTTPServerState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=instances.netbox.eda.nokia.com&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Incident&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=instances.snow.eda.nokia.com&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=IndexAllocationPool&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=InterfaceModule&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=IngressPolicy&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Interface&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Init&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=InterfaceState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=instances.netbox.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=IPAllocationPool&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=instances.snow.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=IPInSubnetAllocationPool&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=InterfaceModule&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=IRBInterface&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Interface&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=IRBInterfaceState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=InterfaceState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ISISInstanceDeployment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=IPAllocationPool&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ISISInstance&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=IPInSubnetAllocationPool&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ISISInstanceState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=IRBInterface&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ISISInterface&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=IRBInterfaceState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ISISInterfaceState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ISISInstanceDeployment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=IslPing&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ISISInstance&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ISL&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ISISInstanceState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ISLState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ISISInterface&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=K8sClientProviderInstance&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ISISInterfaceState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=KeychainDeployment&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=IslPing&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Keychain&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ISL&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=LabelBlockDeployment&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ISLState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=LabelBlock&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=JiraInstance&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=LDPInterfaceState&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=JiraIssue&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=LDPRouterState&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=K8sClientProviderInstance&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=License&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=KeychainDeployment&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=LldpOverlay&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Keychain&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=LoadImage&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=LabelBlockDeployment&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Locator&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=LabelBlock&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Logoutput&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=LDPInterfaceState&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Log&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=LDPRouterState&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=LogState&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=License&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ManagementRouter&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=LldpOverlay&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ManagementRouterState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=LoadImage&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Manifest&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Locator&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MCPClient&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Logoutput&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MCPPromptTemplate&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Log&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MCPResourceDefinition&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=LogState&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MCPSettings&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ManagementRouter&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MCPToolDefinition&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ManagementRouterState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MemoryOverlay&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Manifest&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MetricExport&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MCPClient&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MicroSegmentationPolicy&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MCPPromptTemplate&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MicroSegmentationPolicyState&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MCPResourceDefinition&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MirrorFilterDeployment&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MCPSettings&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MirrorFilter&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MCPToolDefinition&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Mirror&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MemoryOverlay&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MirrorState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MetricExport&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MonitorAggregateState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MicroSegmentationPolicy&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Monitor&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MicroSegmentationPolicyState&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=MonitorState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MirrorFilterDeployment&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Namespace&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MirrorFilter&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NetworksClientProviderInstance&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Mirror&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NetworkTopology&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MirrorState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NodeCertificateAudit&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MonitorAggregateState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NodeConfig&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Monitor&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NodeGroupDeployment&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=MonitorState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NodeGroup&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Namespace&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NodeProfile&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=networksclientproviderinstances.networksclientprovider.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NodeSecurityProfile&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=networksclientproviderinstances.services.eda.nokia.com&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NodeUser&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NetworkTopology&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NodeUserState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NodeCertificateAudit&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Notification&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NodeConfig&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Notifier&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NodeGroupDeployment&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NSXEDAManagedBridgeDomain&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NodeGroup&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NSXPluginInstance&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NodeProfile&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NTPClient&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NodeSecurityProfile&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NTPClientState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NodeUser&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NutanixEDAManagedBridgeDomain&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NodeUserState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=NutanixPluginInstance&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=notifications.discord.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=OpenStackClientProviderInstance&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=notifications.slack.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=OSPFAreaDeployment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Notifier&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=OSPFArea&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NSXEDAManagedBridgeDomain&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=OSPFAreaState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NSXPluginInstance&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=OSPFInstanceDeployment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NTPClient&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=OSPFInstance&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NTPClientState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=OSPFInstanceState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NutanixClientProviderInstance&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=OSPFInterface&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NutanixEDAManagedBridgeDomain&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=OSPFInterfaceState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=NutanixPluginInstance&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Pager&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=OpenStackClientProviderInstance&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Ping&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=OSPFAreaDeployment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Pipelinedefinition&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=OSPFArea&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=PipelineRun&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=OSPFAreaState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=PlatformBackup&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=OSPFInstanceDeployment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=PlatformCertificateAudit&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=OSPFInstance&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=PolicyAttachment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=OSPFInstanceState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=policydeployments.qos.eda.nokia.com&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=OSPFInterface&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=policydeployments.routingpolicies.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=OSPFInterfaceState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Policy&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Pager&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=PowerSupply&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Ping&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=prefixsetdeployments.filters.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Pipelinedefinition&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=prefixsetdeployments.routingpolicies.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=PipelineRun&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=prefixsets.filters.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=PlatformBackup&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=prefixsets.routingpolicies.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=PlatformCertificateAudit&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Producer&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=PolicyAttachment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=providers.ai.core.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=policydeployments.qos.eda.nokia.com&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=providers.notifiers.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=policydeployments.routingpolicies.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Publisher&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Policy&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Queue&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=PowerSupply&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Reboot&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=prefixsetdeployments.filters.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Receiver&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=prefixsetdeployments.routingcommon.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Registry&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=prefixsetdeployments.routingpolicies.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Role&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=prefixsets.filters.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RotateCertificate&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=prefixsets.routingcommon.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RoutedInterface&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=prefixsets.routingpolicies.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RoutedInterfaceState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Producer&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RouteLookup&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=providers.ai.core.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RouterDeployment&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=providers.notifiers.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RouteReflectorClient&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Publisher&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RouteReflectorClientState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Queue&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RouteReflector&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Reboot&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RouteReflectorState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Receiver&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RouterInterconnect&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Registry&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RouterInterconnectState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ReplaceNode&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Router&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Role&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RouterState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RotateCertificate&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RouteTrace&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RoutedInterface&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RunGithubWorkflow&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RoutedInterfaceState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=RunGitlabPipeline&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RouteLookup&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Satelliteprofile&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RouterDeployment&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Satellite&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RouteReflectorClient&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SatelliteState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RouteReflectorClientState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ServerGroup&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RouteReflector&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ServerGroupState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RouteReflectorState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Server&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RouterInterconnect&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SetupEnv&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RouterInterconnectState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SFlow&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Router&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SFlowState&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RouterState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SharedIpService&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RouteTrace&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SigningKey&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RunGithubWorkflow&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SimLink&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=RunGitlabPipeline&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SimNode&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Satelliteprofile&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SlashCommand&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Satellite&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SNMPServer&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SatelliteState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SNMPServerState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ServerGroup&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Source&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ServerGroupState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SSHServer&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Server&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SSHServerState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SetupEnv&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=StandardOut&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SFlow&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=StateConfig&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SFlowState&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=StaticRoute&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SharedIpService&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SubnetAllocationPool&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SigningKey&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Subscriber&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SimLink&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SystemInterface&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SimNode&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SystemInterfaceState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=slashcommands.discord.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SystemLoadBalancer&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=slashcommands.slack.eda.nokia.com&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SystemLoadBalancerState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SNMPServer&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=SystemPing&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SNMPServerState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TagSetDeployment&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Source&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TagSet&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SSHServer&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TargetNode&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SSHServerState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TechSupport&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=StandardOut&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=thresholds.oam.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=StateConfig&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=thresholds.platformmetrics.eda.nokia.com&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=StaticRoute&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TimeZone&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SubnetAllocationPool&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TopoBreakout&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Subscriber&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TopoLinkMonitor&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SystemInterface&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TopoLink&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SystemInterfaceState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TopoLinkState&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SystemLoadBalancer&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Topology&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SystemLoadBalancerState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TopologyGrouping&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=SystemPing&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TopoNode&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TagSetDeployment&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TraceRoute&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TagSet&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TrafficRateOverlay&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TargetNode&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Transactionpipelinerunner&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TechSupport&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TransactionResult&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Templatedefinition&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Transaction&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Templatedefinitionvalidation&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=TrapGroup&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Templateinstancestate&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=UdpProxy&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=thresholds.oam.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=UserDeployment&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=thresholds.platformmetrics.eda.nokia.com&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=VirtualCluster&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TimeZone&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=VirtualNetwork&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TimeZoneState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=VirtualNetworkState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TopoBreakout&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=VLAN&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TopoLinkMonitor&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=VLANState&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TopoLink&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=VmwareEDAManagedBridgeDomain&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TopoLinkState&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=VmwarePluginInstance&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Topology&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=VolumeCheck&amp;version=v1alpha1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TopologyGrouping&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=VolumeOverlay&amp;version=v2</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TopoNode&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=WaitForInput&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TPIExport&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=WorkflowDefinition&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TPIFilter&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=Workflow&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TPIImportDryRun&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://eda-resource-browser.pages.dev/?release=26.8.3&amp;crd=ZTP&amp;version=v1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TPIImport&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TPI&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TPIStorage&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TraceRoute&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TrafficRateOverlay&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Transactionpipelinerunner&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TransactionPipeline&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TransactionResult&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Transaction&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=TrapGroup&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=UdpProxy&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=UserDeployment&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=VirtualCluster&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=VirtualNetwork&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=VirtualNetworkState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=VLAN&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=VLANState&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=VmwareClientProviderInstance&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=VmwareEDAManagedBridgeDomain&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=VmwarePluginInstance&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=VolumeCheck&amp;version=v1alpha1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=VolumeOverlay&amp;version=v2</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=WaitForInput&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=WorkflowDefinition&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=Workflow&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eda-resource-browser.pages.dev/?release=26.12.1&amp;crd=ZTP&amp;version=v1</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

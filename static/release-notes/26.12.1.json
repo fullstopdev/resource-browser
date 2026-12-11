@@ -1,0 +1,3432 @@
+{
+  "toVer": "26.12.1",
+  "fromVer": "26.8.3",
+  "notes": {
+    "newResources": [
+      {
+        "kind": "Bot",
+        "apiVersion": "slack.eda.nokia.com/v1alpha1",
+        "group": "slack.eda.nokia.com",
+        "crdName": "bots.slack.eda.nokia.com",
+        "description": "New Bot CRD introduced in EDA 26.12.1 (slack.eda.nokia.com/v1alpha1)."
+      },
+      {
+        "kind": "ClusterJiraInstance",
+        "apiVersion": "jira.eda.nokia.com/v1alpha1",
+        "group": "jira.eda.nokia.com",
+        "crdName": "clusterjirainstances.jira.eda.nokia.com",
+        "description": "New ClusterJiraInstance CRD introduced in EDA 26.12.1 (jira.eda.nokia.com/v1alpha1)."
+      },
+      {
+        "kind": "ClusterJiraIssue",
+        "apiVersion": "jira.eda.nokia.com/v1alpha1",
+        "group": "jira.eda.nokia.com",
+        "crdName": "clusterjiraissues.jira.eda.nokia.com",
+        "description": "New ClusterJiraIssue CRD introduced in EDA 26.12.1 (jira.eda.nokia.com/v1alpha1)."
+      },
+      {
+        "kind": "HealthOverlay",
+        "apiVersion": "components.eda.nokia.com/v2",
+        "group": "components.eda.nokia.com",
+        "crdName": "healthoverlays.components.eda.nokia.com",
+        "description": "New HealthOverlay CRD introduced in EDA 26.12.1 (components.eda.nokia.com/v2)."
+      },
+      {
+        "kind": "JiraInstance",
+        "apiVersion": "jira.eda.nokia.com/v1alpha1",
+        "group": "jira.eda.nokia.com",
+        "crdName": "jirainstances.jira.eda.nokia.com",
+        "description": "New JiraInstance CRD introduced in EDA 26.12.1 (jira.eda.nokia.com/v1alpha1)."
+      },
+      {
+        "kind": "JiraIssue",
+        "apiVersion": "jira.eda.nokia.com/v1alpha1",
+        "group": "jira.eda.nokia.com",
+        "crdName": "jiraissues.jira.eda.nokia.com",
+        "description": "New JiraIssue CRD introduced in EDA 26.12.1 (jira.eda.nokia.com/v1alpha1)."
+      },
+      {
+        "kind": "K8sClientProviderInstance",
+        "apiVersion": "k8sclientprovider.eda.nokia.com/v1",
+        "group": "k8sclientprovider.eda.nokia.com",
+        "crdName": "k8sclientproviderinstances.k8sclientprovider.eda.nokia.com",
+        "description": "New K8sClientProviderInstance CRD introduced in EDA 26.12.1 (k8sclientprovider.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "NetworksClientProviderInstance",
+        "apiVersion": "networksclientprovider.eda.nokia.com/v1",
+        "group": "networksclientprovider.eda.nokia.com",
+        "crdName": "networksclientproviderinstances.networksclientprovider.eda.nokia.com",
+        "description": "New NetworksClientProviderInstance CRD introduced in EDA 26.12.1 (networksclientprovider.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "Notification",
+        "apiVersion": "slack.eda.nokia.com/v1alpha1",
+        "group": "slack.eda.nokia.com",
+        "crdName": "notifications.slack.eda.nokia.com",
+        "description": "New Notification CRD introduced in EDA 26.12.1 (slack.eda.nokia.com/v1alpha1)."
+      },
+      {
+        "kind": "NutanixClientProviderInstance",
+        "apiVersion": "nutanixclientprovider.eda.nokia.com/v1",
+        "group": "nutanixclientprovider.eda.nokia.com",
+        "crdName": "nutanixclientproviderinstances.nutanixclientprovider.eda.nokia.com",
+        "description": "New NutanixClientProviderInstance CRD introduced in EDA 26.12.1 (nutanixclientprovider.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "OpenStackClientProviderInstance",
+        "apiVersion": "openstackclientprovider.eda.nokia.com/v1",
+        "group": "openstackclientprovider.eda.nokia.com",
+        "crdName": "openstackclientproviderinstances.openstackclientprovider.eda.nokia.com",
+        "description": "New OpenStackClientProviderInstance CRD introduced in EDA 26.12.1 (openstackclientprovider.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "PrefixSetDeployment",
+        "apiVersion": "routingcommon.eda.nokia.com/v1alpha1",
+        "group": "routingcommon.eda.nokia.com",
+        "crdName": "prefixsetdeployments.routingcommon.eda.nokia.com",
+        "description": "New PrefixSetDeployment CRD introduced in EDA 26.12.1 (routingcommon.eda.nokia.com/v1alpha1)."
+      },
+      {
+        "kind": "PrefixSet",
+        "apiVersion": "routingcommon.eda.nokia.com/v1alpha1",
+        "group": "routingcommon.eda.nokia.com",
+        "crdName": "prefixsets.routingcommon.eda.nokia.com",
+        "description": "New PrefixSet CRD introduced in EDA 26.12.1 (routingcommon.eda.nokia.com/v1alpha1)."
+      },
+      {
+        "kind": "ReplaceNode",
+        "apiVersion": "components.eda.nokia.com/v2",
+        "group": "components.eda.nokia.com",
+        "crdName": "replacenodes.components.eda.nokia.com",
+        "description": "New ReplaceNode CRD introduced in EDA 26.12.1 (components.eda.nokia.com/v2)."
+      },
+      {
+        "kind": "SlashCommand",
+        "apiVersion": "slack.eda.nokia.com/v1alpha1",
+        "group": "slack.eda.nokia.com",
+        "crdName": "slashcommands.slack.eda.nokia.com",
+        "description": "New SlashCommand CRD introduced in EDA 26.12.1 (slack.eda.nokia.com/v1alpha1)."
+      },
+      {
+        "kind": "Templatedefinition",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "group": "core.eda.nokia.com",
+        "crdName": "templatedefinitions.core.eda.nokia.com",
+        "description": "New Templatedefinition CRD introduced in EDA 26.12.1 (core.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "Templatedefinitionvalidation",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "group": "core.eda.nokia.com",
+        "crdName": "templatedefinitionvalidations.core.eda.nokia.com",
+        "description": "New Templatedefinitionvalidation CRD introduced in EDA 26.12.1 (core.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "TPIExport",
+        "apiVersion": "tpi.eda.nokia.com/v1",
+        "group": "tpi.eda.nokia.com",
+        "crdName": "tpiexports.tpi.eda.nokia.com",
+        "description": "New TPIExport CRD introduced in EDA 26.12.1 (tpi.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "TPIFilter",
+        "apiVersion": "tpi.eda.nokia.com/v1",
+        "group": "tpi.eda.nokia.com",
+        "crdName": "tpifilters.tpi.eda.nokia.com",
+        "description": "New TPIFilter CRD introduced in EDA 26.12.1 (tpi.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "TPIImportDryRun",
+        "apiVersion": "tpi.eda.nokia.com/v1",
+        "group": "tpi.eda.nokia.com",
+        "crdName": "tpiimportdryruns.tpi.eda.nokia.com",
+        "description": "New TPIImportDryRun CRD introduced in EDA 26.12.1 (tpi.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "TPIImport",
+        "apiVersion": "tpi.eda.nokia.com/v1",
+        "group": "tpi.eda.nokia.com",
+        "crdName": "tpiimports.tpi.eda.nokia.com",
+        "description": "New TPIImport CRD introduced in EDA 26.12.1 (tpi.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "TPI",
+        "apiVersion": "tpi.eda.nokia.com/v1",
+        "group": "tpi.eda.nokia.com",
+        "crdName": "tpis.tpi.eda.nokia.com",
+        "description": "New TPI CRD introduced in EDA 26.12.1 (tpi.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "TPIStorage",
+        "apiVersion": "tpi.eda.nokia.com/v1",
+        "group": "tpi.eda.nokia.com",
+        "crdName": "tpistorages.tpi.eda.nokia.com",
+        "description": "New TPIStorage CRD introduced in EDA 26.12.1 (tpi.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "TransactionPipeline",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "group": "core.eda.nokia.com",
+        "crdName": "transactionpipelines.core.eda.nokia.com",
+        "description": "New TransactionPipeline CRD introduced in EDA 26.12.1 (core.eda.nokia.com/v1)."
+      },
+      {
+        "kind": "VmwareClientProviderInstance",
+        "apiVersion": "vmwareclientprovider.eda.nokia.com/v1",
+        "group": "vmwareclientprovider.eda.nokia.com",
+        "crdName": "vmwareclientproviderinstances.vmwareclientprovider.eda.nokia.com",
+        "description": "New VmwareClientProviderInstance CRD introduced in EDA 26.12.1 (vmwareclientprovider.eda.nokia.com/v1)."
+      }
+    ],
+    "removedResources": [
+      {
+        "kind": "K8sClientProviderInstance",
+        "apiVersion": "k8s-client-provider.eda.nokia.com/v1alpha1",
+        "reason": "API version v1alpha1 removed from the EDA 26.12.1 catalog — migrate or decommission existing K8sClientProviderInstance resources using k8s-client-provider.eda.nokia.com/v1alpha1."
+      },
+      {
+        "kind": "OpenStackClientProviderInstance",
+        "apiVersion": "openstack-client-provider.eda.nokia.com/v1alpha1",
+        "reason": "API version v1alpha1 removed from the EDA 26.12.1 catalog — migrate or decommission existing OpenStackClientProviderInstance resources using openstack-client-provider.eda.nokia.com/v1alpha1."
+      }
+    ],
+    "modifiedResources": [
+      {
+        "kind": "Alarm",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.targetsAffected.items.properties.kind",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.targetsAffected.items.properties.kind available on Alarm; existing manifests remain valid."
+          },
+          {
+            "field": "spec.targetsAffected.items.properties.namespace",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.targetsAffected.items.properties.namespace available on Alarm; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "ApplyTopology",
+        "apiVersion": "netbox.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.netboxClientTimeoutMinutes",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "ApplyTopology manifests referencing spec.netboxClientTimeoutMinutes must remove this field before apply."
+          },
+          {
+            "field": "spec.networkTopologyTimeoutMinutes",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "ApplyTopology manifests referencing spec.networkTopologyTimeoutMinutes must remove this field before apply."
+          }
+        ]
+      },
+      {
+        "kind": "Backend",
+        "apiVersion": "aifabrics.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.bfdIntervalMs",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.bfdIntervalMs available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.bestEffort",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rocev2QoS.properties.bestEffort available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.controlQueue",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rocev2QoS.properties.controlQueue available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.ingressPFC",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rocev2QoS.properties.ingressPFC available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.queueCommittedBurstSizeBytes",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rocev2QoS.properties.queueCommittedBurstSizeBytes available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.ecnMaxDropProbabilityPercent.maximum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rocev2QoS.properties.ecnMaxDropProbabilityPercent.maximum available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.ecnMaxDropProbabilityPercent.minimum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rocev2QoS.properties.ecnMaxDropProbabilityPercent.minimum available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.ecnSlopeMaxThresholdPercent.maximum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rocev2QoS.properties.ecnSlopeMaxThresholdPercent.maximum available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.ecnSlopeMaxThresholdPercent.minimum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rocev2QoS.properties.ecnSlopeMaxThresholdPercent.minimum available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.ecnSlopeMinThresholdPercent.maximum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rocev2QoS.properties.ecnSlopeMinThresholdPercent.maximum available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.ecnSlopeMinThresholdPercent.minimum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rocev2QoS.properties.ecnSlopeMinThresholdPercent.minimum available on Backend; existing manifests remain valid."
+          },
+          {
+            "field": "spec.rocev2QoS.properties.queueMaximumBurstSizeBytes.description",
+            "changeType": "type_change",
+            "before": "\"Maximum amount of shared buffer memory available to the queue in bytes.\"",
+            "after": "\"Maximum amount of shared buffer memory available to the lossless RoCE data egress queue (unicast-3) in bytes.\"",
+            "networkBehavior": "Description on Backend changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.stripes.items.properties.stripeID.maximum",
+            "changeType": "type_change",
+            "before": "256",
+            "after": "255",
+            "networkBehavior": "Maximum on Backend changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "status.health.description",
+            "changeType": "type_change",
+            "before": "\"Indicates the health score of the Fabric.  The health score of the Fabric is determined by the aggregate health score of the resources emitted by the Fabric such as ISL, DefaultRouteReflectors etc.\"",
+            "after": "\"Indicates the health score of the Backend.\"",
+            "networkBehavior": "Description on Backend changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "status.operationalState.description",
+            "changeType": "type_change",
+            "before": "\"Operational state of the Fabric.  The operational state of the fabric is determined by monitoring the operational state of the following resources (if applicable): DefaultRouters, ISLs.\"",
+            "after": "\"Operational state of the Backend.  The operational state of the Backend is determined by monitoring the operational state of the following resources: the stripe and stripe connector Fabrics, the GPU isolation group Routers and the GPU-facing RoutedInterfaces.\"",
+            "networkBehavior": "Description on Backend changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "status.stripeConnector.properties.stripeConnectorNodes.description",
+            "changeType": "type_change",
+            "before": "\"List of stripe connector nodes in the Stripe.\"",
+            "after": "\"List of nodes in the stripe connector.\"",
+            "networkBehavior": "Description on Backend changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "BridgeDomain",
+        "apiVersion": "services.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.deployment",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.deployment available on BridgeDomain; existing manifests remain valid."
+          },
+          {
+            "field": "spec.exportPolicies",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.exportPolicies available on BridgeDomain; existing manifests remain valid."
+          },
+          {
+            "field": "spec.importPolicies",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.importPolicies available on BridgeDomain; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "Catalog",
+        "apiVersion": "appstore.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.branches",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.branches available on Catalog; existing manifests remain valid."
+          },
+          {
+            "field": "status.effectiveURL",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.effectiveURL available on Catalog; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "ClientProvider",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.version",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.version available on ClientProvider; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "ClientTable",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.version",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.version available on ClientTable; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "ClusterExport",
+        "apiVersion": "remotewrite.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.exports.items.properties.labels.properties.dynamic.items.required",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "ClusterExport manifests referencing spec.exports.items.properties.labels.properties.dynamic.items.required must remove this field before apply."
+          }
+        ]
+      },
+      {
+        "kind": "ClusterMetricExport",
+        "apiVersion": "otlp.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.exports.items.properties.attributes.properties.dynamic.items.required",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "ClusterMetricExport manifests referencing spec.exports.items.properties.attributes.properties.dynamic.items.required must remove this field before apply."
+          }
+        ]
+      },
+      {
+        "kind": "ClusterReceiver",
+        "apiVersion": "otlp.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.writeOptions.required",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "ClusterReceiver manifests referencing spec.writeOptions.required must remove this field before apply."
+          }
+        ]
+      },
+      {
+        "kind": "DefaultBGPGroup",
+        "apiVersion": "protocols.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.ipv4LabeledUnicast",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv4LabeledUnicast available on DefaultBGPGroup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv6LabeledUnicast",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv6LabeledUnicast available on DefaultBGPGroup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv4Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv4Unicast.properties.addPaths available on DefaultBGPGroup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv6Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv6Unicast.properties.addPaths available on DefaultBGPGroup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.l2VPNEVPN.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.l2VPNEVPN.properties.addPaths available on DefaultBGPGroup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.localPreference.maximum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.localPreference.maximum available on DefaultBGPGroup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.vpnIPv4Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.vpnIPv4Unicast.properties.addPaths available on DefaultBGPGroup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.vpnIPv6Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.vpnIPv6Unicast.properties.addPaths available on DefaultBGPGroup; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "DefaultBGPPeer",
+        "apiVersion": "protocols.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.ipv4LabeledUnicast",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv4LabeledUnicast available on DefaultBGPPeer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv6LabeledUnicast",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv6LabeledUnicast available on DefaultBGPPeer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv4Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv4Unicast.properties.addPaths available on DefaultBGPPeer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv6Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv6Unicast.properties.addPaths available on DefaultBGPPeer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.l2VPNEVPN.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.l2VPNEVPN.properties.addPaths available on DefaultBGPPeer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.localPreference.maximum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.localPreference.maximum available on DefaultBGPPeer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.vpnIPv4Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.vpnIPv4Unicast.properties.addPaths available on DefaultBGPPeer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.vpnIPv6Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.vpnIPv6Unicast.properties.addPaths available on DefaultBGPPeer; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "DefaultInterface",
+        "apiVersion": "routing.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.ipv4Parameters",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv4Parameters available on DefaultInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv6Parameters",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv6Parameters available on DefaultInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.qos",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.qos available on DefaultInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.bfd.properties.type",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.bfd.properties.type available on DefaultInterface; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "DefaultRouteReflectorClient",
+        "apiVersion": "protocols.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.ipv4LabeledUnicast",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv4LabeledUnicast available on DefaultRouteReflectorClient; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv6LabeledUnicast",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv6LabeledUnicast available on DefaultRouteReflectorClient; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv4Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv4Unicast.properties.addPaths available on DefaultRouteReflectorClient; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv6Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv6Unicast.properties.addPaths available on DefaultRouteReflectorClient; existing manifests remain valid."
+          },
+          {
+            "field": "spec.l2VPNEVPN.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.l2VPNEVPN.properties.addPaths available on DefaultRouteReflectorClient; existing manifests remain valid."
+          },
+          {
+            "field": "spec.vpnIPv4Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.vpnIPv4Unicast.properties.addPaths available on DefaultRouteReflectorClient; existing manifests remain valid."
+          },
+          {
+            "field": "spec.vpnIPv6Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.vpnIPv6Unicast.properties.addPaths available on DefaultRouteReflectorClient; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "DefaultRouteReflector",
+        "apiVersion": "protocols.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.ipv4LabeledUnicast",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv4LabeledUnicast available on DefaultRouteReflector; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv6LabeledUnicast",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv6LabeledUnicast available on DefaultRouteReflector; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv4Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv4Unicast.properties.addPaths available on DefaultRouteReflector; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv6Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv6Unicast.properties.addPaths available on DefaultRouteReflector; existing manifests remain valid."
+          },
+          {
+            "field": "spec.l2VPNEVPN.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.l2VPNEVPN.properties.addPaths available on DefaultRouteReflector; existing manifests remain valid."
+          },
+          {
+            "field": "spec.vpnIPv4Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.vpnIPv4Unicast.properties.addPaths available on DefaultRouteReflector; existing manifests remain valid."
+          },
+          {
+            "field": "spec.vpnIPv6Unicast.properties.addPaths",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.vpnIPv6Unicast.properties.addPaths available on DefaultRouteReflector; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "DefaultRouter",
+        "apiVersion": "routing.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.l3NeighborSync",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.l3NeighborSync available on DefaultRouter; existing manifests remain valid."
+          },
+          {
+            "field": "spec.bgp.properties.labeledUnicast",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.bgp.properties.labeledUnicast available on DefaultRouter; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "Destination",
+        "apiVersion": "logging.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.rotation.properties.rolloverSizeMegabytes.description",
+            "changeType": "type_change",
+            "before": "\"File size, in megabytes, at which the current log file is closed and a new one is started. Only supported on SR Linux.\"",
+            "after": "\"File size, in megabytes, at which the current log file is closed and a new one is started. Only supported on SR Linux and EOS.\"",
+            "networkBehavior": "Description on Destination changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.rotation.properties.rotationLimit.description",
+            "changeType": "type_change",
+            "before": "\"Number of rolled-over log files to keep before the oldest is discarded.\"",
+            "after": "\"Number of rolled-over log files to keep before the oldest is discarded. Only supported on SR Linux and SR OS.\"",
+            "networkBehavior": "Description on Destination changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.syslog.properties.sourceInterface",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.syslog.properties.sourceInterface available on Destination; existing manifests remain valid."
+          },
+          {
+            "field": "spec.syslog.properties.sourceInterfaceKind",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.syslog.properties.sourceInterfaceKind available on Destination; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "EgressPolicy",
+        "apiVersion": "qos.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.queueManagement.items.properties.queues.items.required",
+            "changeType": "type_change",
+            "before": "[\"maximumBurstSizeBytes\",\"queue\"]",
+            "after": "[\"queue\"]",
+            "networkBehavior": "Required on EgressPolicy changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "EngineConfig",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.cumulusProvider",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.cumulusProvider available on EngineConfig; existing manifests remain valid."
+          },
+          {
+            "field": "spec.edash",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.edash available on EngineConfig; existing manifests remain valid."
+          },
+          {
+            "field": "spec.remoteUrlRewrites",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.remoteUrlRewrites available on EngineConfig; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ui",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ui available on EngineConfig; existing manifests remain valid."
+          },
+          {
+            "field": "spec.allocationPools.properties.alarms.properties.criticalThreshold.description",
+            "changeType": "type_change",
+            "before": "\"Set the threshold for which a critical alarm will be generated for allocation pool instance utilization, as a percentage.\\nUsing a value of 0 will disable the generation of major threshold alarms.\"",
+            "after": "\"Set the threshold for which a critical alarm will be generated for allocation pool instance utilization, as a percentage.\\nA value of 0 uses the default of 95.\"",
+            "networkBehavior": "Description on EngineConfig changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.allocationPools.properties.alarms.properties.majorThreshold.description",
+            "changeType": "type_change",
+            "before": "\"Set the threshold for which a major alarm will be generated for allocation pool instance utilization, as a percentage.\\nUsing a value of 0 will disable the generation of major threshold alarms.\"",
+            "after": "\"Set the threshold for which a major alarm will be generated for allocation pool instance utilization, as a percentage.\\nA value of 0 uses the default of 90.\"",
+            "networkBehavior": "Description on EngineConfig changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.allocationPools.properties.alarms.properties.minorThreshold.description",
+            "changeType": "type_change",
+            "before": "\"Set the threshold for which a minor alarm will be generated for allocation pool instance utilization, as a percentage.\\nUsing a value of 0 will disable the generation of minor threshold alarms.\"",
+            "after": "\"Set the threshold for which a minor alarm will be generated for allocation pool instance utilization, as a percentage.\\nA value of 0 uses the default of 80.\"",
+            "networkBehavior": "Description on EngineConfig changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.api.properties.loadBalancerClass",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.api.properties.loadBalancerClass available on EngineConfig; existing manifests remain valid."
+          },
+          {
+            "field": "spec.branchInstance.properties.runSharedIPController.description",
+            "changeType": "type_change",
+            "before": "\"Indicates if branch instance needs to run shared ip controller.\\nVirtual Clusters rely on host provider\"",
+            "after": "\"Indicates if branch instance needs to run shared IP controller.\\nVirtual Clusters rely on host provider\"",
+            "networkBehavior": "Description on EngineConfig changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.branchOptions.properties.sharedAddress.default",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.branchOptions.properties.sharedAddress.default available on EngineConfig; existing manifests remain valid."
+          },
+          {
+            "field": "spec.cluster.properties.external.properties.relaxDomainNameEnforcement.description",
+            "changeType": "type_change",
+            "before": "\"Relax enforcement of client origins from configured cluster.external.domainName\"",
+            "after": "\"Relax enforcement of client origins from configured cluster.external.domainName\\nLimitations:\\n * Relaxed enforcement introduces security risks. False is recommended for production deployments.\\n * HTTP proxies using oauthProxy type authentication may not work with relaxed enforcement.\\n * Changing this value requires an EDA cluster restart\"",
+            "networkBehavior": "Description on EngineConfig changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.kubernetes.properties.exports.description",
+            "changeType": "type_change",
+            "before": "\"List of GVKs to export to kubernetes.  By default, any CR created by a script will not be exported to kubernetes\\nunless listed in the exports list.\"",
+            "after": "\"List of GVKs to export to kubernetes.  By default, any CR created by a script will not be exported to kubernetes\\nunless listed in the exports list. When mode is None, an entry in this list also unblocks import for that GVK.\"",
+            "networkBehavior": "Description on EngineConfig changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.kubernetes.properties.imports.description",
+            "changeType": "type_change",
+            "before": "\"List of GVKs to import from kubernetes.  By default, any CR used by a script will already have its spec imported.\"",
+            "after": "\"List of GVKs to import from Kubernetes. Imports apply only to GVKs that CE synchronizes with Kubernetes:\\nwith mode All, non-derived resources are imported (and any CR used by a script already has its spec imported);\\nwith mode None, a GVK is imported only when it is also listed in exports.\\nDerived resources (created by scripts) are in Kubernetes only when their GVK is listed in exports, and only\\ntheir status is imported (policy all), never their spec.\"",
+            "networkBehavior": "Description on EngineConfig changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.kubernetes.properties.mode.default",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.kubernetes.properties.mode.default available on EngineConfig; existing manifests remain valid."
+          },
+          {
+            "field": "spec.kubernetes.properties.mode.enum",
+            "changeType": "enum_added",
+            "before": "[\"None\"]",
+            "after": "[\"None\",\"All\"]",
+            "networkBehavior": "Enum on EngineConfig gained allowed value(s): All; existing manifests remain valid."
+          },
+          {
+            "field": "status.appliedKubernetesExports",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.appliedKubernetesExports available on EngineConfig; existing manifests remain valid."
+          },
+          {
+            "field": "status.appliedKubernetesMode",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.appliedKubernetesMode available on EngineConfig; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "Export",
+        "apiVersion": "prom.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.exports.items.properties.labels.properties.dynamic.items.required",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "Export manifests referencing spec.exports.items.properties.labels.properties.dynamic.items.required must remove this field before apply."
+          }
+        ]
+      },
+      {
+        "kind": "Export",
+        "apiVersion": "remotewrite.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.exports.items.properties.labels.properties.dynamic.items.required",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "Export manifests referencing spec.exports.items.properties.labels.properties.dynamic.items.required must remove this field before apply."
+          }
+        ]
+      },
+      {
+        "kind": "Fabric",
+        "apiVersion": "fabrics.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.borderLeafs.properties.protocolSettings",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.borderLeafs.properties.protocolSettings available on Fabric; existing manifests remain valid."
+          },
+          {
+            "field": "spec.leafs.properties.protocolSettings",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.leafs.properties.protocolSettings available on Fabric; existing manifests remain valid."
+          },
+          {
+            "field": "spec.overlayProtocol.properties.bgp.properties.evpn",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.overlayProtocol.properties.bgp.properties.evpn available on Fabric; existing manifests remain valid."
+          },
+          {
+            "field": "spec.overlayProtocol.properties.bgp.properties.routeReflector",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.overlayProtocol.properties.bgp.properties.routeReflector available on Fabric; existing manifests remain valid."
+          },
+          {
+            "field": "spec.overlayProtocol.properties.bgp.properties.routeReflectorClient",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.overlayProtocol.properties.bgp.properties.routeReflectorClient available on Fabric; existing manifests remain valid."
+          },
+          {
+            "field": "spec.spines.properties.protocolSettings",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.spines.properties.protocolSettings available on Fabric; existing manifests remain valid."
+          },
+          {
+            "field": "spec.superSpines.properties.protocolSettings",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.superSpines.properties.protocolSettings available on Fabric; existing manifests remain valid."
+          },
+          {
+            "field": "spec.underlayProtocol.properties.bgp.properties.evpn",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.underlayProtocol.properties.bgp.properties.evpn available on Fabric; existing manifests remain valid."
+          },
+          {
+            "field": "spec.underlayProtocol.properties.bgp.properties.ipv4",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.underlayProtocol.properties.bgp.properties.ipv4 available on Fabric; existing manifests remain valid."
+          },
+          {
+            "field": "spec.underlayProtocol.properties.bgp.properties.ipv6",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.underlayProtocol.properties.bgp.properties.ipv6 available on Fabric; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "FabricTopology",
+        "apiVersion": "fabrics.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.edgeLinkTemplates.items.properties.breakouts.items.properties.local.properties.lanes",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.edgeLinkTemplates.items.properties.breakouts.items.properties.local.properties.lanes available on FabricTopology; existing manifests remain valid."
+          },
+          {
+            "field": "spec.edgeLinkTemplates.items.properties.breakouts.items.properties.remote.properties.lanes",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.edgeLinkTemplates.items.properties.breakouts.items.properties.remote.properties.lanes available on FabricTopology; existing manifests remain valid."
+          },
+          {
+            "field": "spec.edgeLinkTemplates.items.properties.interfacesInLAG.description",
+            "changeType": "type_change",
+            "before": "\"Number of interfaces in the edge link LocalLAG bundle.\\nInterfacesInLAG=4 defines a LocalLAG bundle with 4 member interfaces.\"",
+            "after": "\"Number of interfaces in the edge link LocalLAG bundle.\\nInterfacesInLAG=4 defines a LocalLAG bundle with 4 member interfaces.\\nDefaults to 1 when zero or omitted.\"",
+            "networkBehavior": "Description on FabricTopology changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.edgeLinkTemplates.items.properties.nodesInLAG.description",
+            "changeType": "type_change",
+            "before": "\"The number of topology nodes that participate in each ESLAG bundle.\\nNodesInLAG parameter controls how many leaf nodes each workload is multihomed to. With nodesInLAG=2, every workload connects to a pair of leaves.\"",
+            "after": "\"The number of topology nodes that participate in each ESLAG bundle.\\nNodesInLAG parameter controls how many leaf nodes each workload is multihomed to. With nodesInLAG=2, every workload connects to a pair of leaves.\\nDefaults to 2 when zero or omitted. The number of nodes selected by the edge link group\\nmust be divisible by nodesInLAG.\"",
+            "networkBehavior": "Description on FabricTopology changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.edgeLinkTemplates.items.properties.type.description",
+            "changeType": "type_change",
+            "before": "\"The type of the edge link.\"",
+            "after": "\"The type of the edge link. Defaults to Edge when omitted.\"",
+            "networkBehavior": "Description on FabricTopology changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.interSwitchLinkTemplates.items.properties.breakouts.items.properties.local.properties.lanes",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.interSwitchLinkTemplates.items.properties.breakouts.items.properties.local.properties.lanes available on FabricTopology; existing manifests remain valid."
+          },
+          {
+            "field": "spec.interSwitchLinkTemplates.items.properties.breakouts.items.properties.remote.properties.lanes",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.interSwitchLinkTemplates.items.properties.breakouts.items.properties.remote.properties.lanes available on FabricTopology; existing manifests remain valid."
+          },
+          {
+            "field": "spec.interSwitchLinkTemplates.items.properties.interfacesInLAG.description",
+            "changeType": "type_change",
+            "before": "\"InterfacesInLAG, when greater than zero, defines the number of inter-switch link interfaces in a LocalLAG bundle.\\nEach ISL group in a pod template using this link template emits LAG bundles where every bundle\\nhas InterfacesInLAG number of member interfaces between the local and remote node pair.\"",
+            "after": "\"InterfacesInLAG, when greater than zero, defines the number of inter-switch link interfaces in a LocalLAG bundle.\\nEach ISL group in a pod template using this link template emits LAG bundles where every bundle\\nhas InterfacesInLAG number of member interfaces between the local and remote node pair.\\nWhen zero or omitted, no LAG is created and the group emits plain point-to-point links.\"",
+            "networkBehavior": "Description on FabricTopology changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.nodeTemplates.items.properties.satelliteNodes.items.properties.macAddress.description",
+            "changeType": "type_change",
+            "before": "\" MAC Address of the satellite node.\"",
+            "after": "\"MAC Address of the satellite node.\"",
+            "networkBehavior": "Description on FabricTopology changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.podTemplates.items.properties.edgeLinkGroups.items.properties.count.description",
+            "changeType": "type_change",
+            "before": "\"Number of endpoints to connect to the edge link group.\"",
+            "after": "\"Number of links to create per selected node.\\nFor an ESLAG template, the number of multihomed interfaces per group of nodesInLAG nodes.\\nWhen zero or omitted, no links are created.\"",
+            "networkBehavior": "Description on FabricTopology changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "FTPServer",
+        "apiVersion": "management.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.listeningInterface",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.listeningInterface available on FTPServer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.listeningInterfaceKind",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.listeningInterfaceKind available on FTPServer; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "GroupTagPoolSetup",
+        "apiVersion": "microsegmentation.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.has7220IxrD2D3Legacy",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.has7220IxrD2D3Legacy available on GroupTagPoolSetup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.has7220IxrD2D3.description",
+            "changeType": "type_change",
+            "before": "\"Has7220IxrD2D3 is true when the network includes Nokia 7220 IXR D2 or D3 systems.\\nWhen true, group tag index ranges are validated against a maximum of 127.\"",
+            "after": "\"Has7220IxrD2D3 is true when the network includes Nokia 7220 IXR D2 or D3 systems.\\nWhen true, group tag index ranges are validated against a maximum of 255\"",
+            "networkBehavior": "Description on GroupTagPoolSetup changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "GroupTag",
+        "apiVersion": "microsegmentation.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.communitySet",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.communitySet available on GroupTag; existing manifests remain valid."
+          },
+          {
+            "field": "status.scopes.items.description",
+            "changeType": "type_change",
+            "before": "\"ScopeTagStatus holds the status for one scope (e.g. vnet1): scopeName, tag, nodes\"",
+            "after": "\"ScopeTagStatus holds the status for one scope (e.g. vnet1): scopeName, scopeKind, tag, nodes\"",
+            "networkBehavior": "Description on GroupTag changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "status.scopes.items.properties.scopeKind",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.scopes.items.properties.scopeKind available on GroupTag; existing manifests remain valid."
+          },
+          {
+            "field": "status.scopes.items.required",
+            "changeType": "type_change",
+            "before": "[\"scopeName\",\"tag\"]",
+            "after": "[\"scopeKind\",\"scopeName\",\"tag\"]",
+            "networkBehavior": "Required on GroupTag changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "GRPCServer",
+        "apiVersion": "management.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.listeningInterface",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.listeningInterface available on GRPCServer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.listeningInterfaceKind",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.listeningInterfaceKind available on GRPCServer; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "HttpProxy",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.oauthProxy",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.oauthProxy available on HttpProxy; existing manifests remain valid."
+          },
+          {
+            "field": "spec.authType.description",
+            "changeType": "type_change",
+            "before": "\"Determines where authentication happens.\\nIf \\\"atDestination\\\", then no authentication happens in API server and any auth tokens are forwarded as is.\\nIf \\\"inApiServer\\\", then authentication happens within the API server and auth tokens are stripped prior to forwarding.\"",
+            "after": "\"Determines where authentication happens.\\nIf \\\"atDestination\\\", then no authentication happens in API server and any auth tokens are forwarded as is.\\nIf \\\"inApiServer\\\", then authentication happens within the API server and auth tokens are stripped prior to forwarding.\\nIf \\\"oauthProxy\\\", then the API server authenticates via forward-auth (nginx auth_request style)\\nand injects X-Auth-Request-* identity headers on the upstream request.\"",
+            "networkBehavior": "Description on HttpProxy changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.authType.enum",
+            "changeType": "enum_added",
+            "before": "[\"atDestination\",\"inApiServer\"]",
+            "after": "[\"atDestination\",\"inApiServer\",\"oauthProxy\"]",
+            "networkBehavior": "Enum on HttpProxy gained allowed value(s): oauthProxy; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "HTTPServer",
+        "apiVersion": "management.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.listeningInterface",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.listeningInterface available on HTTPServer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.listeningInterfaceKind",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.listeningInterfaceKind available on HTTPServer; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "Init",
+        "apiVersion": "bootstrap.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.mgmt.properties.filters",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.mgmt.properties.filters available on Init; existing manifests remain valid."
+          },
+          {
+            "field": "spec.mgmt.properties.interface.description",
+            "changeType": "type_change",
+            "before": "\"Mgmt interface selector\"",
+            "after": "\"Mgmt interface selector. Supported only on SR Linux, ignored for other platforms.\"",
+            "networkBehavior": "Description on Init changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.mgmt.properties.interface.properties.vlanID",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.mgmt.properties.interface.properties.vlanID available on Init; existing manifests remain valid."
+          },
+          {
+            "field": "spec.mgmt.properties.interface.properties.subinterfaceIndex.minimum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.mgmt.properties.interface.properties.subinterfaceIndex.minimum available on Init; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "Interface",
+        "apiVersion": "interfaces.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.ethernet.properties.macAddress",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ethernet.properties.macAddress available on Interface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ethernet.properties.crcMonitor.properties.signalDegrade.description",
+            "changeType": "type_change",
+            "before": "\"Signal degrade threshold configuration.\\neda:ui:title=\\\"Signal Degrade\\\"\"",
+            "after": "\"Signal degrade threshold configuration.\"",
+            "networkBehavior": "Description on Interface changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.ethernet.properties.crcMonitor.properties.signalFailure.description",
+            "changeType": "type_change",
+            "before": "\"Signal failure threshold configuration.\\neda:ui:title=\\\"Signal Failure\\\"\"",
+            "after": "\"Signal failure threshold configuration.\"",
+            "networkBehavior": "Description on Interface changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.lag.properties.multihoming.properties.l3NeighborSync",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.lag.properties.multihoming.properties.l3NeighborSync available on Interface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.lldp.description",
+            "changeType": "type_change",
+            "before": "\"Enable or disable LLDP on the members of the interface.\"",
+            "after": "\"Enable or disable Link Layer Discovery Protocol (LLDP) on the members of the interface.\"",
+            "networkBehavior": "Description on Interface changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.mode.description",
+            "changeType": "type_change",
+            "before": "\"Set interface mode for platforms that support explicit configuration of access or network mode. [SROS only]\"",
+            "after": "\"Set interface mode for platforms that support explicit configuration of access, network or hybrid mode. [SROS only]\"",
+            "networkBehavior": "Description on Interface changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "IRBInterface",
+        "apiVersion": "services.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.defaultRouterSelectors",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.defaultRouterSelectors available on IRBInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.defaultRouters",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.defaultRouters available on IRBInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.deployment",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.deployment available on IRBInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.vrrp",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.vrrp available on IRBInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.egress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Egress policy references to use at egress.\"",
+            "after": "\"List of QoS Egress policy references to use at egress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on IRBInterface changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.ingress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Ingress policy references to use at ingress.\"",
+            "after": "\"List of QoS Ingress policy references to use at ingress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on IRBInterface changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.router.description",
+            "changeType": "type_change",
+            "before": "\"Reference to a Router.\"",
+            "after": "\"Reference to a Router. Mutually exclusive with DefaultRouters and DefaultRouterSelectors.\"",
+            "networkBehavior": "Description on IRBInterface changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "ISL",
+        "apiVersion": "fabrics.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.bgp.properties.remoteBGPGroup",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.bgp.properties.remoteBGPGroup available on ISL; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "ManagementRouter",
+        "apiVersion": "bootstrap.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.interface.properties.vlanID",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.interface.properties.vlanID available on ManagementRouter; existing manifests remain valid."
+          },
+          {
+            "field": "spec.interface.properties.subinterfaceIndex.minimum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.interface.properties.subinterfaceIndex.minimum available on ManagementRouter; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "Manifest",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.appInfo.properties.ociSpecVersion.description",
+            "changeType": "type_change",
+            "before": "\"OCI Spec version of the built app image, populated by the edabuilder cli\"",
+            "after": "\"OCI Spec version of the built app image, populated by the edabuilder CLI\"",
+            "networkBehavior": "Description on Manifest changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.components.items.properties.crd.properties.ui.properties.categoryKey",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.components.items.properties.crd.properties.ui.properties.categoryKey available on Manifest; existing manifests remain valid."
+          },
+          {
+            "field": "spec.components.items.properties.crd.properties.ui.properties.nameKey",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.components.items.properties.crd.properties.ui.properties.nameKey available on Manifest; existing manifests remain valid."
+          },
+          {
+            "field": "spec.components.items.properties.view.properties.ui.properties.categoryKey",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.components.items.properties.view.properties.ui.properties.categoryKey available on Manifest; existing manifests remain valid."
+          },
+          {
+            "field": "spec.components.items.properties.view.properties.ui.properties.nameKey",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.components.items.properties.view.properties.ui.properties.nameKey available on Manifest; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "MetricExport",
+        "apiVersion": "otlp.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.exports.items.properties.attributes.properties.dynamic.items.required",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "MetricExport manifests referencing spec.exports.items.properties.attributes.properties.dynamic.items.required must remove this field before apply."
+          }
+        ]
+      },
+      {
+        "kind": "NetworkTopology",
+        "apiVersion": "topologies.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.linkTemplates.items.properties.breakouts.items.properties.local.properties.lanes",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.linkTemplates.items.properties.breakouts.items.properties.local.properties.lanes available on NetworkTopology; existing manifests remain valid."
+          },
+          {
+            "field": "spec.linkTemplates.items.properties.breakouts.items.properties.remote.properties.lanes",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.linkTemplates.items.properties.breakouts.items.properties.remote.properties.lanes available on NetworkTopology; existing manifests remain valid."
+          },
+          {
+            "field": "spec.nodeTemplates.items.properties.satelliteNodes.items.properties.macAddress.description",
+            "changeType": "type_change",
+            "before": "\" MAC Address of the satellite node.\"",
+            "after": "\"MAC Address of the satellite node.\"",
+            "networkBehavior": "Description on NetworkTopology changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.nodes.items.properties.npp.properties.mode.description",
+            "changeType": "type_change",
+            "before": "\"The mode in which this TopoNode is functioning.\\n\\\"normal\\\" (the default)\\n   indicates that NPP is expecting an endpoint to exist, and will accept and confirm changes only if the endpoint\\n   accepts them.\\n\\\"maintenance\\\"\\n   indicates that no changes will be accepted for the TopoNode, irrespective if the endpoint is up and reachable.\\n   The exception is if an upgrade is occuring, in which case changes will be accepted.\\n\\\"null\\\"\\n\\t  indicates that changes will be accepted from CRs and no NPP will be spun up. NPP validation will not occur.\\n   This may be useful in playground mode to avoid spinning up of 1000s of NPPs.\\n\\\"emulate\\\"\\n   indicates that changes will be accepted at the NPP level, without pushing them to a endpoint. NPP validation\\n   still occurs.  If no IP address is present, we also run in emulate mode.\\n\\\"monitor\\\"\\n   indicates that state will be collectd but config will not be pushed to a endpoint. NPP validation still occurs.\"",
+            "after": "\"The mode in which this TopoNode is functioning.\\n\\\"normal\\\" (the default)\\n   indicates that NPP is expecting an endpoint to exist, and will accept and confirm changes only if the endpoint\\n   accepts them.\\n\\\"maintenance\\\"\\n   indicates that no changes will be accepted for the TopoNode, irrespective if the endpoint is up and reachable.\\n   The exception is if an upgrade is occuring, in which case changes will be accepted.\\n\\\"null\\\"\\n\\t  indicates that changes will be accepted from CRs and no NPP will be spun up. NPP validation will not occur.\\n   This may be useful in playground mode to avoid spinning up of 1000s of NPPs.\\n\\\"emulate\\\"\\n   indicates that changes will be accepted at the NPP level, without pushing them to a endpoint. NPP validation\\n   still occurs.  If no IP address is present, we also run in emulate mode.\\n\\\"monitor\\\"\\n   indicates that state will be collectd but config will not be pushed to a endpoint. NPP validation still occurs.\\n\\\"force\\\"\\n   behaves as \\\"normal\\\", except that changes are accepted and committed even when the endpoint is unreachable.\\n   The change is pushed once the endpoint returns, and the transaction reports a warning rather than failing.\"",
+            "networkBehavior": "Description on NetworkTopology changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.nodes.items.properties.npp.properties.mode.enum",
+            "changeType": "enum_changed",
+            "before": "[5 items]",
+            "after": "[6 items]",
+            "networkBehavior": "Enum on NetworkTopology allowed values changed — added: value(s); removed: value(s)."
+          },
+          {
+            "field": "spec.nodes.items.properties.satelliteNodes.items.properties.macAddress.description",
+            "changeType": "type_change",
+            "before": "\" MAC Address of the satellite node.\"",
+            "after": "\"MAC Address of the satellite node.\"",
+            "networkBehavior": "Description on NetworkTopology changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "NodeGroup",
+        "apiVersion": "aaa.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.rules.items.properties.operatingSystem.enum",
+            "changeType": "enum_added",
+            "before": "[\"srl\",\"sros\"]",
+            "after": "[\"srl\",\"sros\",\"cumulus\",\"eos\"]",
+            "networkBehavior": "Enum on NodeGroup gained allowed value(s): cumulus, eos; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "NodeSecurityProfile",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.nodes.description",
+            "changeType": "type_change",
+            "before": "\" TopoNodes to apply this security profile to.\"",
+            "after": "\"TopoNodes to apply this security profile to.\"",
+            "networkBehavior": "Description on NodeSecurityProfile changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.tls.properties.issuerCASecret",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.tls.properties.issuerCASecret available on NodeSecurityProfile; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "Notification",
+        "apiVersion": "discord.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.allowedRoles",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.allowedRoles available on Notification; existing manifests remain valid."
+          },
+          {
+            "field": "spec.allowedUsers",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.allowedUsers available on Notification; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "NSXPluginInstance",
+        "apiVersion": "nsx.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.operationalMode",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "NSXPluginInstance manifests referencing spec.operationalMode must remove this field before apply."
+          }
+        ]
+      },
+      {
+        "kind": "NutanixPluginInstance",
+        "apiVersion": "nutanix.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.operationalMode",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "NutanixPluginInstance manifests referencing spec.operationalMode must remove this field before apply."
+          }
+        ]
+      },
+      {
+        "kind": "Pipelinedefinition",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.rollback",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.rollback available on Pipelinedefinition; existing manifests remain valid."
+          },
+          {
+            "field": "spec.jobs.items.properties.revert",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.jobs.items.properties.revert available on Pipelinedefinition; existing manifests remain valid."
+          },
+          {
+            "field": "spec.jobs.items.properties.transaction",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.jobs.items.properties.transaction available on Pipelinedefinition; existing manifests remain valid."
+          },
+          {
+            "field": "spec.jobs.items.properties.steps.items.properties.shell",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.jobs.items.properties.steps.items.properties.shell available on Pipelinedefinition; existing manifests remain valid."
+          },
+          {
+            "field": "status.valid.description",
+            "changeType": "type_change",
+            "before": "\"True when the definition has all required fields and passes validation checks,\\ne.g. no circular dependencies, and valid workflow references and job dependencies.\"",
+            "after": "\"True when the definition has all required fields and passes validation checks,\\ne.g. no circular dependencies, and valid workflow references and job dependencies.\\nunset until the definition has been validated, ie  spec.Enabled is false\"",
+            "networkBehavior": "Description on Pipelinedefinition changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "PipelineRun",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.resolvedJobGraph",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.resolvedJobGraph available on PipelineRun; existing manifests remain valid."
+          },
+          {
+            "field": "status.forwardOutcome",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.forwardOutcome available on PipelineRun; existing manifests remain valid."
+          },
+          {
+            "field": "status.rollbackStatus",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.rollbackStatus available on PipelineRun; existing manifests remain valid."
+          },
+          {
+            "field": "status.commitResult.enum",
+            "changeType": "enum_added",
+            "before": "[\"Success\",\"Failure\",\"Skipped\"]",
+            "after": "[\"Success\",\"Failure\",\"Skipped\",\"Cancelled\"]",
+            "networkBehavior": "Enum on PipelineRun gained allowed value(s): Cancelled; existing manifests remain valid."
+          },
+          {
+            "field": "status.jobs.items.properties.detail",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.jobs.items.properties.detail available on PipelineRun; existing manifests remain valid."
+          },
+          {
+            "field": "status.jobs.items.properties.transactionRef",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.jobs.items.properties.transactionRef available on PipelineRun; existing manifests remain valid."
+          },
+          {
+            "field": "status.jobs.items.properties.conclusion.enum",
+            "changeType": "enum_added",
+            "before": "[\"Success\",\"Failure\",\"Skipped\"]",
+            "after": "[\"Success\",\"Failure\",\"Skipped\",\"Cancelled\"]",
+            "networkBehavior": "Enum on PipelineRun gained allowed value(s): Cancelled; existing manifests remain valid."
+          },
+          {
+            "field": "status.jobs.items.properties.jobType.description",
+            "changeType": "type_change",
+            "before": "\"The kind of job: a pod, a Flow Engine workflow, or a nested pipeline.\"",
+            "after": "\"The kind of job: a pod, a workflow, a nested pipeline, or a transaction.\"",
+            "networkBehavior": "Description on PipelineRun changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "status.jobs.items.properties.jobType.enum",
+            "changeType": "enum_changed",
+            "before": "[\"Pod\",\"Workflow\",\"Pipeline\"]",
+            "after": "[5 items]",
+            "networkBehavior": "Enum on PipelineRun allowed values changed — added: value(s); removed: value(s)."
+          },
+          {
+            "field": "status.jobs.items.properties.outcome.enum",
+            "changeType": "enum_added",
+            "before": "[\"Success\",\"Failure\",\"Skipped\"]",
+            "after": "[\"Success\",\"Failure\",\"Skipped\",\"Cancelled\"]",
+            "networkBehavior": "Enum on PipelineRun gained allowed value(s): Cancelled; existing manifests remain valid."
+          },
+          {
+            "field": "status.jobs.items.properties.phase.enum",
+            "changeType": "enum_changed",
+            "before": "[\"PreCommit\",\"PostCommit\"]",
+            "after": "[5 items]",
+            "networkBehavior": "Enum on PipelineRun allowed values changed — added: value(s); removed: value(s)."
+          },
+          {
+            "field": "status.jobs.items.properties.state.enum",
+            "changeType": "enum_changed",
+            "before": "[5 items]",
+            "after": "[6 items]",
+            "networkBehavior": "Enum on PipelineRun allowed values changed — added: value(s); removed: value(s)."
+          },
+          {
+            "field": "status.jobs.items.properties.steps.items.properties.conclusion.enum",
+            "changeType": "enum_added",
+            "before": "[\"Success\",\"Failure\",\"Skipped\"]",
+            "after": "[\"Success\",\"Failure\",\"Skipped\",\"Cancelled\"]",
+            "networkBehavior": "Enum on PipelineRun gained allowed value(s): Cancelled; existing manifests remain valid."
+          },
+          {
+            "field": "status.jobs.items.properties.steps.items.properties.outcome.enum",
+            "changeType": "enum_added",
+            "before": "[\"Success\",\"Failure\",\"Skipped\"]",
+            "after": "[\"Success\",\"Failure\",\"Skipped\",\"Cancelled\"]",
+            "networkBehavior": "Enum on PipelineRun gained allowed value(s): Cancelled; existing manifests remain valid."
+          },
+          {
+            "field": "status.phaseStatus.items.properties.phase.enum",
+            "changeType": "enum_changed",
+            "before": "[\"PreCommit\",\"PostCommit\"]",
+            "after": "[5 items]",
+            "networkBehavior": "Enum on PipelineRun allowed values changed — added: value(s); removed: value(s)."
+          },
+          {
+            "field": "status.state.enum",
+            "changeType": "enum_changed",
+            "before": "[6 items]",
+            "after": "[8 items]",
+            "networkBehavior": "Enum on PipelineRun allowed values changed — added: value(s); removed: value(s)."
+          }
+        ]
+      },
+      {
+        "kind": "Receiver",
+        "apiVersion": "otlp.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.writeOptions.required",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "Receiver manifests referencing spec.writeOptions.required must remove this field before apply."
+          }
+        ]
+      },
+      {
+        "kind": "Registry",
+        "apiVersion": "appstore.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.skipManifestIntegrityVerification",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.skipManifestIntegrityVerification available on Registry; existing manifests remain valid."
+          },
+          {
+            "field": "spec.mirror.description",
+            "changeType": "type_change",
+            "before": "\"Mirror registry of the original remote registry.\\nApp store will use the mirror instead of the original registry that is referenced by a registry.\"",
+            "after": "\"Mirror registry of the original remote registry.\\nApp store will use the mirror instead of the original registry that is referenced by a registry.\\n\\nDeprecated: use the EngineConfig spec.remoteUrlRewrites instead; this field will be removed in a future\\nrelease. A mirror is applied when an app is installed, so it is written into the installed resources and\\ntakes precedence over the remoteUrlRewrites, which are applied when images and files are fetched.\"",
+            "networkBehavior": "Description on Registry changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "status.effectiveURL",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.effectiveURL available on Registry; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "RoutedInterface",
+        "apiVersion": "services.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.vrrp",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.vrrp available on RoutedInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.egress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Egress policy references to use at egress.\"",
+            "after": "\"List of QoS Egress policy references to use at egress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on RoutedInterface changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.ingress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Ingress policy references to use at ingress.\"",
+            "after": "\"List of QoS Ingress policy references to use at ingress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on RoutedInterface changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "Router",
+        "apiVersion": "services.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.deployment",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.deployment available on Router; existing manifests remain valid."
+          },
+          {
+            "field": "spec.exportPolicies",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.exportPolicies available on Router; existing manifests remain valid."
+          },
+          {
+            "field": "spec.importPolicies",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.importPolicies available on Router; existing manifests remain valid."
+          },
+          {
+            "field": "spec.l3NeighborSync",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.l3NeighborSync available on Router; existing manifests remain valid."
+          },
+          {
+            "field": "spec.nodeSelectors.description",
+            "changeType": "type_change",
+            "before": "\"Node selectors for deployment constraints.  If Nodes are selected, the Router will only be deployed on the Nodes selected, if left blank it will be deployed on all Nodes for which there are IRB or RoutedInterfaces referencing this Router.\"",
+            "after": "\"Node selectors for deployment constraints.  If Nodes are selected, the Router will only be deployed on the selected Nodes that also have an IRB or RoutedInterface referencing this Router, if left blank it will be deployed on all Nodes for which there are IRB or RoutedInterfaces referencing this Router.\"",
+            "networkBehavior": "Description on Router changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "ServerGroup",
+        "apiVersion": "aaa.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.router",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.router available on ServerGroup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.sourceInterface",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.sourceInterface available on ServerGroup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.sourceInterfaceKind",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.sourceInterfaceKind available on ServerGroup; existing manifests remain valid."
+          },
+          {
+            "field": "spec.routerKind.enum",
+            "changeType": "enum_added",
+            "before": "[\"DefaultRouter\",\"ManagementRouter\"]",
+            "after": "[\"DefaultRouter\",\"ManagementRouter\",\"Router\"]",
+            "networkBehavior": "Enum on ServerGroup gained allowed value(s): Router; existing manifests remain valid."
+          },
+          {
+            "field": "spec.tacacs.properties.vsaServiceRequests",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.tacacs.properties.vsaServiceRequests available on ServerGroup; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "SharedIpService",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.allocateNodePorts",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.allocateNodePorts available on SharedIpService; existing manifests remain valid."
+          },
+          {
+            "field": "spec.loadBalancerClass",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.loadBalancerClass available on SharedIpService; existing manifests remain valid."
+          },
+          {
+            "field": "spec.serviceType",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.serviceType available on SharedIpService; existing manifests remain valid."
+          },
+          {
+            "field": "spec.singleStack",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.singleStack available on SharedIpService; existing manifests remain valid."
+          },
+          {
+            "field": "spec.standalone",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.standalone available on SharedIpService; existing manifests remain valid."
+          },
+          {
+            "field": "status.assignedIPs",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.assignedIPs available on SharedIpService; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "SigningKey",
+        "apiVersion": "appstore.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.certificateAuthorities",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.certificateAuthorities available on SigningKey; existing manifests remain valid."
+          },
+          {
+            "field": "spec.publicKeys.minItems",
+            "changeType": "removed",
+            "before": "",
+            "after": "",
+            "networkBehavior": "SigningKey manifests referencing spec.publicKeys.minItems must remove this field before apply."
+          },
+          {
+            "field": "spec.publicKeys.description",
+            "changeType": "type_change",
+            "before": "\"PublicKeys is the non-empty list of trusted cosign-compatible public keys.\"",
+            "after": "\"PublicKeys are trusted public keys (PKIX PEM) for key-signed bundles.\\nInstall matches the bundle's public key hint to these entries. They are\\nnot used for bundles that carry a certificate.\"",
+            "networkBehavior": "Description on SigningKey changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "status.loadedCertificateCount",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.loadedCertificateCount available on SigningKey; existing manifests remain valid."
+          },
+          {
+            "field": "status.lastRefreshTime.description",
+            "changeType": "type_change",
+            "before": "\"LastRefreshTime is the last time the controller validated spec.publicKeys.\"",
+            "after": "\"LastRefreshTime is the last time the controller validated spec entries.\"",
+            "networkBehavior": "Description on SigningKey changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "status.loaded.description",
+            "changeType": "type_change",
+            "before": "\"Loaded is true when every entry in spec.publicKeys parsed successfully as a public key.\"",
+            "after": "\"Loaded is true when every spec entry parsed (public keys and CAs) and at\\nleast one trust entry is present. Expired CAs still count as loaded.\"",
+            "networkBehavior": "Description on SigningKey changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "SimNode",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.serialNumber",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.serialNumber available on SimNode; existing manifests remain valid."
+          },
+          {
+            "field": "spec.satelliteNodes.items.properties.macAddress.description",
+            "changeType": "type_change",
+            "before": "\" MAC Address of the satellite node.\"",
+            "after": "\"MAC Address of the satellite node.\"",
+            "networkBehavior": "Description on SimNode changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "SNMPServer",
+        "apiVersion": "management.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.listeningInterface",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.listeningInterface available on SNMPServer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.listeningInterfaceKind",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.listeningInterfaceKind available on SNMPServer; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "Source",
+        "apiVersion": "logging.eda.nokia.com/v1alpha1",
+        "changes": [
+          {
+            "field": "spec.subsystems.properties.extensions.properties.eosExtensions",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.subsystems.properties.extensions.properties.eosExtensions available on Source; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "SSHServer",
+        "apiVersion": "management.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.algorithms",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.algorithms available on SSHServer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.listeningInterface",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.listeningInterface available on SSHServer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.listeningInterfaceKind",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.listeningInterfaceKind available on SSHServer; existing manifests remain valid."
+          },
+          {
+            "field": "spec.enablePasswordAuthentication.description",
+            "changeType": "type_change",
+            "before": "\"Enable password authentication for the SSH server. If disabled, only key-based authentication will be allowed.\"",
+            "after": "\"Enable or disable password authentication for the SSH server.\"",
+            "networkBehavior": "Description on SSHServer changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "SystemInterface",
+        "apiVersion": "routing.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.ipv4Parameters",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv4Parameters available on SystemInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.ipv6Parameters",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.ipv6Parameters available on SystemInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.qos",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.qos available on SystemInterface; existing manifests remain valid."
+          },
+          {
+            "field": "spec.bfd.properties.type",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.bfd.properties.type available on SystemInterface; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "TopologyGrouping",
+        "apiVersion": "topologies.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.groupSelectors.items.properties.groupIcon",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.groupSelectors.items.properties.groupIcon available on TopologyGrouping; existing manifests remain valid."
+          },
+          {
+            "field": "spec.groupSelectors.items.properties.nodeIcon",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.groupSelectors.items.properties.nodeIcon available on TopologyGrouping; existing manifests remain valid."
+          },
+          {
+            "field": "spec.tierSelectors.items.properties.nodeIcon",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.tierSelectors.items.properties.nodeIcon available on TopologyGrouping; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "TopoNode",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.npp.properties.mode.description",
+            "changeType": "type_change",
+            "before": "\"The mode in which this TopoNode is functioning.\\n\\\"normal\\\" (the default)\\n   indicates that NPP is expecting an endpoint to exist, and will accept and confirm changes only if the endpoint\\n   accepts them.\\n\\\"maintenance\\\"\\n   indicates that no changes will be accepted for the TopoNode, irrespective if the endpoint is up and reachable.\\n   The exception is if an upgrade is occuring, in which case changes will be accepted.\\n\\\"null\\\"\\n\\t  indicates that changes will be accepted from CRs and no NPP will be spun up. NPP validation will not occur.\\n   This may be useful in playground mode to avoid spinning up of 1000s of NPPs.\\n\\\"emulate\\\"\\n   indicates that changes will be accepted at the NPP level, without pushing them to a endpoint. NPP validation\\n   still occurs.  If no IP address is present, we also run in emulate mode.\\n\\\"monitor\\\"\\n   indicates that state will be collectd but config will not be pushed to a endpoint. NPP validation still occurs.\"",
+            "after": "\"The mode in which this TopoNode is functioning.\\n\\\"normal\\\" (the default)\\n   indicates that NPP is expecting an endpoint to exist, and will accept and confirm changes only if the endpoint\\n   accepts them.\\n\\\"maintenance\\\"\\n   indicates that no changes will be accepted for the TopoNode, irrespective if the endpoint is up and reachable.\\n   The exception is if an upgrade is occuring, in which case changes will be accepted.\\n\\\"null\\\"\\n\\t  indicates that changes will be accepted from CRs and no NPP will be spun up. NPP validation will not occur.\\n   This may be useful in playground mode to avoid spinning up of 1000s of NPPs.\\n\\\"emulate\\\"\\n   indicates that changes will be accepted at the NPP level, without pushing them to a endpoint. NPP validation\\n   still occurs.  If no IP address is present, we also run in emulate mode.\\n\\\"monitor\\\"\\n   indicates that state will be collectd but config will not be pushed to a endpoint. NPP validation still occurs.\\n\\\"force\\\"\\n   behaves as \\\"normal\\\", except that changes are accepted and committed even when the endpoint is unreachable.\\n   The change is pushed once the endpoint returns, and the transaction reports a warning rather than failing.\"",
+            "networkBehavior": "Description on TopoNode changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.npp.properties.mode.enum",
+            "changeType": "enum_changed",
+            "before": "[5 items]",
+            "after": "[6 items]",
+            "networkBehavior": "Enum on TopoNode allowed values changed — added: value(s); removed: value(s)."
+          },
+          {
+            "field": "spec.satelliteNodes.items.properties.macAddress.description",
+            "changeType": "type_change",
+            "before": "\" MAC Address of the satellite node.\"",
+            "after": "\"MAC Address of the satellite node.\"",
+            "networkBehavior": "Description on TopoNode changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "status.provider-details",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.provider-details available on TopoNode; existing manifests remain valid."
+          },
+          {
+            "field": "status.provider-pod",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.provider-pod available on TopoNode; existing manifests remain valid."
+          },
+          {
+            "field": "status.syncedTransaction",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.syncedTransaction available on TopoNode; existing manifests remain valid."
+          },
+          {
+            "field": "status.syncedTransactionTime",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.syncedTransactionTime available on TopoNode; existing manifests remain valid."
+          },
+          {
+            "field": "status.transaction",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.transaction available on TopoNode; existing manifests remain valid."
+          },
+          {
+            "field": "status.transactionTime",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field status.transactionTime available on TopoNode; existing manifests remain valid."
+          },
+          {
+            "field": "status.node-state.description",
+            "changeType": "type_change",
+            "before": "\"The current state of the connection between NPP and the node.\\n\\\"TryingToConnect\\\"\\n   NPP is attempting to connect and establish connectivity to the node\\n\\\"WaitingForInitialCfg\\\"\\n   NPP is connected to the node but waiting for intial config to push\\n\\\"Committing\\\"\\n\\t  NPP is in progress of committing\\n\\\"RetryingCommit\\\"\\n   NPP lost sync to node and is re-pushing current config\\n\\\"Synced\\\"\\n   NPP is in fully synced state\\n\\\"Standby\\\"\\n   NPP is running in standby mode. This state is only used on standby clusters with georedundancy.\\n\\\"NoIpAddress\\\"\\n   NPP is running but there is no IP address for node. This only happens in sim setups when\\n   CX has not created the simulated node, or the simulated pod failed to launch due to image error.\"",
+            "after": "\"The current state of the connection between NPP and the node.\\n\\\"TryingToConnect\\\"\\n   NPP is attempting to connect and establish connectivity to the node\\n\\\"WaitingForInitialCfg\\\"\\n   NPP is connected to the node but waiting for intial config to push\\n\\\"Committing\\\"\\n\\t  NPP is in progress of committing\\n\\\"RetryingCommit\\\"\\n   NPP lost sync to node and is re-pushing current config\\n\\\"Synced\\\"\\n   NPP is in fully synced state\\n\\\"Standby\\\"\\n   NPP is running in standby mode. This state is only used on standby clusters with georedundancy.\\n\\\"NoIpAddress\\\"\\n   NPP is running but there is no IP address for node. This only happens in sim setups when\\n   CX has not created the simulated node, or the simulated pod failed to launch due to image error.\\n\\\"NoCommitProvider\\\"\\n   This node is reached through a provider pod and that pod has not come up, so NPP has\\n   nothing to dial. Only set for nodes whose operating system NPP cannot drive directly.\"",
+            "networkBehavior": "Description on TopoNode changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      },
+      {
+        "kind": "TransactionResult",
+        "apiVersion": "core.eda.nokia.com/v1",
+        "changes": [
+          {
+            "field": "spec.constituentTransactionIds",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.constituentTransactionIds available on TransactionResult; existing manifests remain valid."
+          },
+          {
+            "field": "spec.truncatedMessage",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.truncatedMessage available on TransactionResult; existing manifests remain valid."
+          },
+          {
+            "field": "spec.executionSummary.properties.inputResourceSummary",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.executionSummary.properties.inputResourceSummary available on TransactionResult; existing manifests remain valid."
+          },
+          {
+            "field": "spec.executionSummary.properties.targetsModified.items.properties.kind",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.executionSummary.properties.targetsModified.items.properties.kind available on TransactionResult; existing manifests remain valid."
+          },
+          {
+            "field": "spec.targetErrors.items.properties.warnings",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.targetErrors.items.properties.warnings available on TransactionResult; existing manifests remain valid."
+          }
+        ]
+      },
+      {
+        "kind": "VirtualNetwork",
+        "apiVersion": "services.eda.nokia.com/v2",
+        "changes": [
+          {
+            "field": "spec.bridgeDomains.items.properties.spec.properties.deployment",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.bridgeDomains.items.properties.spec.properties.deployment available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.bridgeDomains.items.properties.spec.properties.exportPolicies",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.bridgeDomains.items.properties.spec.properties.exportPolicies available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.bridgeDomains.items.properties.spec.properties.importPolicies",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.bridgeDomains.items.properties.spec.properties.importPolicies available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.bridgeInterfaces.items.properties.spec.properties.egress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Egress policy references to use at egress.\"",
+            "after": "\"List of QoS Egress policy references to use at egress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.bridgeInterfaces.items.properties.spec.properties.ingress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Ingress policy references to use at ingress.\"",
+            "after": "\"List of QoS Ingress policy references to use at ingress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.bridgeInterfaces.items.properties.spec.properties.uplink.properties.egress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Egress policy references to use at egress.\"",
+            "after": "\"List of QoS Egress policy references to use at egress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.bridgeInterfaces.items.properties.spec.properties.uplink.properties.ingress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Ingress policy references to use at ingress.\"",
+            "after": "\"List of QoS Ingress policy references to use at ingress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.irbInterfaces.items.properties.spec.x-kubernetes-validations",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.irbInterfaces.items.properties.spec.x-kubernetes-validations available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.irbInterfaces.items.properties.spec.properties.defaultRouterSelectors",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.irbInterfaces.items.properties.spec.properties.defaultRouterSelectors available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.irbInterfaces.items.properties.spec.properties.defaultRouters",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.irbInterfaces.items.properties.spec.properties.defaultRouters available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.irbInterfaces.items.properties.spec.properties.deployment",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.irbInterfaces.items.properties.spec.properties.deployment available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.irbInterfaces.items.properties.spec.properties.vrrp",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.irbInterfaces.items.properties.spec.properties.vrrp available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.irbInterfaces.items.properties.spec.properties.egress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Egress policy references to use at egress.\"",
+            "after": "\"List of QoS Egress policy references to use at egress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.irbInterfaces.items.properties.spec.properties.ingress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Ingress policy references to use at ingress.\"",
+            "after": "\"List of QoS Ingress policy references to use at ingress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.irbInterfaces.items.properties.spec.properties.router.description",
+            "changeType": "type_change",
+            "before": "\"Reference to a Router.\"",
+            "after": "\"Reference to a Router. Mutually exclusive with DefaultRouters and DefaultRouterSelectors.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.irbInterfaces.items.properties.spec.required",
+            "changeType": "type_change",
+            "before": "[\"bridgeDomain\",\"router\"]",
+            "after": "[\"bridgeDomain\"]",
+            "networkBehavior": "Required on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.protocols.properties.bgp.properties.bgpGroups.items.properties.spec.properties.localPreference.maximum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.protocols.properties.bgp.properties.bgpGroups.items.properties.spec.properties.localPreference.maximum available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.protocols.properties.bgp.properties.bgpPeers.items.properties.spec.properties.localPreference.maximum",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.protocols.properties.bgp.properties.bgpPeers.items.properties.spec.properties.localPreference.maximum available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.protocols.properties.isis.properties.spec.properties.addressFamilies.default",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.protocols.properties.isis.properties.spec.properties.addressFamilies.default available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.protocols.properties.ospf.items.properties.spec.properties.addressFamily.description",
+            "changeType": "type_change",
+            "before": "\"Selects an address family for OSPFv3. It is mandatory to specify at least one address family when OSPFv3 is selected.\"",
+            "after": "\"Selects an address family for OSPFv3. It is mandatory to specify an address family when OSPFv3 is selected.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.routedInterfaces.items.properties.spec.properties.vrrp",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.routedInterfaces.items.properties.spec.properties.vrrp available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.routedInterfaces.items.properties.spec.properties.egress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Egress policy references to use at egress.\"",
+            "after": "\"List of QoS Egress policy references to use at egress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.routedInterfaces.items.properties.spec.properties.ingress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Ingress policy references to use at ingress.\"",
+            "after": "\"List of QoS Ingress policy references to use at ingress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.routers.items.properties.spec.properties.deployment",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.routers.items.properties.spec.properties.deployment available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.routers.items.properties.spec.properties.exportPolicies",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.routers.items.properties.spec.properties.exportPolicies available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.routers.items.properties.spec.properties.importPolicies",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.routers.items.properties.spec.properties.importPolicies available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.routers.items.properties.spec.properties.l3NeighborSync",
+            "changeType": "optional_added",
+            "before": "",
+            "after": "",
+            "networkBehavior": "New optional field spec.routers.items.properties.spec.properties.l3NeighborSync available on VirtualNetwork; existing manifests remain valid."
+          },
+          {
+            "field": "spec.routers.items.properties.spec.properties.nodeSelectors.description",
+            "changeType": "type_change",
+            "before": "\"Node selectors for deployment constraints.  If Nodes are selected, the Router will only be deployed on the Nodes selected, if left blank it will be deployed on all Nodes for which there are IRB or RoutedInterfaces referencing this Router.\"",
+            "after": "\"Node selectors for deployment constraints.  If Nodes are selected, the Router will only be deployed on the selected Nodes that also have an IRB or RoutedInterface referencing this Router, if left blank it will be deployed on all Nodes for which there are IRB or RoutedInterfaces referencing this Router.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.vlans.items.properties.spec.properties.egress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Egress policy references to use at egress.\"",
+            "after": "\"List of QoS Egress policy references to use at egress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.vlans.items.properties.spec.properties.ingress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Ingress policy references to use at ingress.\"",
+            "after": "\"List of QoS Ingress policy references to use at ingress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.vlans.items.properties.spec.properties.uplink.properties.egress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Egress policy references to use at egress.\"",
+            "after": "\"List of QoS Egress policy references to use at egress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          },
+          {
+            "field": "spec.vlans.items.properties.spec.properties.uplink.properties.ingress.properties.qosPolicies.description",
+            "changeType": "type_change",
+            "before": "\"List of QoS Ingress policy references to use at ingress.\"",
+            "after": "\"List of QoS Ingress policy references to use at ingress.\\nUsers are advised to configure QoS policies with only rewrite, classifier, or\\npolicer-related settings that apply to the sub-interface.\"",
+            "networkBehavior": "Description on VirtualNetwork changed type or structure; validate existing values against the new schema."
+          }
+        ]
+      }
+    ],
+    "deprecated": [
+      {
+        "kind": "AggregateRoute",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "aggregateroutes.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate AggregateRoute manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "BGPGroup",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "bgpgroups.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate BGPGroup manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "BGPGroupDeployment",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "bgpgroupdeployments.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate BGPGroupDeployment manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "BGPGroupState",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "bgpgroupstates.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate BGPGroupState manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "BGPPeer",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "bgppeers.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate BGPPeer manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "BGPPeerState",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "bgppeerstates.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate BGPPeerState manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "BridgeDomain",
+        "group": "services.eda.nokia.com",
+        "crdName": "bridgedomains.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate BridgeDomain manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "BridgeDomainDeployment",
+        "group": "services.eda.nokia.com",
+        "crdName": "bridgedomaindeployments.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate BridgeDomainDeployment manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "BridgeDomainState",
+        "group": "services.eda.nokia.com",
+        "crdName": "bridgedomainstates.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate BridgeDomainState manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "BridgeInterface",
+        "group": "services.eda.nokia.com",
+        "crdName": "bridgeinterfaces.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate BridgeInterface manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "BridgeInterfaceState",
+        "group": "services.eda.nokia.com",
+        "crdName": "bridgeinterfacestates.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate BridgeInterfaceState manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "CheckDefaultBgpPeers",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "checkdefaultbgppeerss.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate CheckDefaultBgpPeers manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "DefaultAggregateRoute",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "defaultaggregateroutes.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate DefaultAggregateRoute manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "DefaultBGPGroup",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "defaultbgpgroups.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate DefaultBGPGroup manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "DefaultBGPGroupDeployment",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "defaultbgpgroupdeployments.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate DefaultBGPGroupDeployment manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "DefaultBGPPeer",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "defaultbgppeers.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate DefaultBGPPeer manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "DefaultRouteReflector",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "defaultroutereflectors.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate DefaultRouteReflector manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "DefaultRouteReflectorClient",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "defaultroutereflectorclients.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate DefaultRouteReflectorClient manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "DefaultStaticRoute",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "defaultstaticroutes.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate DefaultStaticRoute manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "DHCPRelay",
+        "group": "services.eda.nokia.com",
+        "crdName": "dhcprelays.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate DHCPRelay manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "EdgePing",
+        "group": "services.eda.nokia.com",
+        "crdName": "edgepings.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate EdgePing manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "EgressPolicy",
+        "group": "qos.eda.nokia.com",
+        "crdName": "egresspolicys.qos.eda.nokia.com",
+        "recommendedApiVersion": "qos.eda.nokia.com/v2",
+        "migrationPath": "Migrate EgressPolicy manifests from qos.eda.nokia.com/v1alpha1 → qos.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "qos.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "qos.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "ForwardingClass",
+        "group": "qos.eda.nokia.com",
+        "crdName": "forwardingclasss.qos.eda.nokia.com",
+        "recommendedApiVersion": "qos.eda.nokia.com/v2",
+        "migrationPath": "Migrate ForwardingClass manifests from qos.eda.nokia.com/v1alpha1 → qos.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "qos.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "qos.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "IngressPolicy",
+        "group": "qos.eda.nokia.com",
+        "crdName": "ingresspolicys.qos.eda.nokia.com",
+        "recommendedApiVersion": "qos.eda.nokia.com/v2",
+        "migrationPath": "Migrate IngressPolicy manifests from qos.eda.nokia.com/v1alpha1 → qos.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "qos.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "qos.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "IRBInterface",
+        "group": "services.eda.nokia.com",
+        "crdName": "irbinterfaces.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate IRBInterface manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "IRBInterfaceState",
+        "group": "services.eda.nokia.com",
+        "crdName": "irbinterfacestates.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate IRBInterfaceState manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "PolicyAttachment",
+        "group": "qos.eda.nokia.com",
+        "crdName": "policyattachments.qos.eda.nokia.com",
+        "recommendedApiVersion": "qos.eda.nokia.com/v2",
+        "migrationPath": "Migrate PolicyAttachment manifests from qos.eda.nokia.com/v1alpha1 → qos.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "qos.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "qos.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "PolicyDeployment",
+        "group": "qos.eda.nokia.com",
+        "crdName": "policydeployments.qos.eda.nokia.com",
+        "recommendedApiVersion": "qos.eda.nokia.com/v2",
+        "migrationPath": "Migrate PolicyDeployment manifests from qos.eda.nokia.com/v1alpha1 → qos.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "qos.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "qos.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "Queue",
+        "group": "qos.eda.nokia.com",
+        "crdName": "queues.qos.eda.nokia.com",
+        "recommendedApiVersion": "qos.eda.nokia.com/v2",
+        "migrationPath": "Migrate Queue manifests from qos.eda.nokia.com/v1alpha1 → qos.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "qos.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "qos.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "RoutedInterface",
+        "group": "services.eda.nokia.com",
+        "crdName": "routedinterfaces.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate RoutedInterface manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "RoutedInterfaceState",
+        "group": "services.eda.nokia.com",
+        "crdName": "routedinterfacestates.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate RoutedInterfaceState manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "Router",
+        "group": "services.eda.nokia.com",
+        "crdName": "routers.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate Router manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "RouterDeployment",
+        "group": "services.eda.nokia.com",
+        "crdName": "routerdeployments.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate RouterDeployment manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "RouteReflector",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "routereflectors.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate RouteReflector manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "RouteReflectorClient",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "routereflectorclients.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate RouteReflectorClient manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "RouteReflectorClientState",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "routereflectorclientstates.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate RouteReflectorClientState manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "RouteReflectorState",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "routereflectorstates.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate RouteReflectorState manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "RouterState",
+        "group": "services.eda.nokia.com",
+        "crdName": "routerstates.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate RouterState manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "StateConfig",
+        "group": "services.eda.nokia.com",
+        "crdName": "stateconfigs.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate StateConfig manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "StaticRoute",
+        "group": "protocols.eda.nokia.com",
+        "crdName": "staticroutes.protocols.eda.nokia.com",
+        "recommendedApiVersion": "protocols.eda.nokia.com/v2",
+        "migrationPath": "Migrate StaticRoute manifests from protocols.eda.nokia.com/v1alpha1 → protocols.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "protocols.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "protocols.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "VirtualNetwork",
+        "group": "services.eda.nokia.com",
+        "crdName": "virtualnetworks.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate VirtualNetwork manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "VirtualNetworkState",
+        "group": "services.eda.nokia.com",
+        "crdName": "virtualnetworkstates.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate VirtualNetworkState manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "VLAN",
+        "group": "services.eda.nokia.com",
+        "crdName": "vlans.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate VLAN manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      },
+      {
+        "kind": "VLANState",
+        "group": "services.eda.nokia.com",
+        "crdName": "vlanstates.services.eda.nokia.com",
+        "recommendedApiVersion": "services.eda.nokia.com/v2",
+        "migrationPath": "Migrate VLANState manifests from services.eda.nokia.com/v1alpha1 → services.eda.nokia.com/v2",
+        "deprecatedVersions": [
+          {
+            "version": "v1",
+            "apiVersion": "services.eda.nokia.com/v1",
+            "removedInVersion": "Next major release",
+            "newInRelease": false
+          },
+          {
+            "version": "v1alpha1",
+            "apiVersion": "services.eda.nokia.com/v1alpha1",
+            "removedInVersion": "Next major release",
+            "newInRelease": true
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "added": 25,
+    "removed": 2,
+    "modified": 60,
+    "deprecated": 88,
+    "unchanged": 183,
+    "specChanges": 195
+  },
+  "timestamp": 1797023121092,
+  "source": "comparison"
+}
